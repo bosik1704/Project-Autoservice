@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% from "_icons.html" import ico %}
+{% block title %}Сторінку не знайдено{% endblock %}
+{% block content %}
+<div class="content-wrap narrow">
+  <section class="info-card center">
+    <span class="big-ico">{{ ico("search") }}</span>
+    <h1>404 — сторінку не знайдено</h1>
+    <p>Такої сторінки не існує або сервіс було видалено.</p>
+    <p><a class="action primary" href="/">{{ ico("map") }}<span>На головну</span></a></p>
+  </section>
+</div>
+{% endblock %}

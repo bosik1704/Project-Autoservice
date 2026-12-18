@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Пошук автосервісу{% endblock %} — Львівська область</title>
+  <meta name="description" content="Пошук найближчого автосервісу у Львівській області за відстанню, видами послуг і графіком роботи.">
+  <meta name="theme-color" content="#1F2329">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    /* Тема до першого малювання (без «блимання»): збережений вибір або системна схема. */
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("autoservice.theme"); } catch (e) { /* сховище недоступне */ }
+      if (t !== "light" && t !== "dark") {
+        t = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      }
+      document.documentElement.dataset.theme = t;
+    })();
+  </script>
+  <link rel="icon" type="image/svg+xml" href="/static/img/favicon.svg">
+  <link rel="stylesheet" href="/static/vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body class="page-{{ page }}">
+  {% from "_icons.html" import ico, sprite, theme_toggle %}
+  {{ sprite() }}
+  <a class="skip-link" href="#main">Перейти до змісту</a>
+  {% block topbar %}
+  <header class="topbar">
+    <a class="brand" href="/">{{ ico("logo", "logo") }}<span>Автосервіс поруч</span></a>
+    <div class="topbar-actions">
+      {{ theme_toggle() }}
+      <a class="pill-link" href="/">{{ ico("map") }}<span>До карти</span></a>
+    </div>
+  </header>
+  {% endblock %}
+  <main id="main">
+    {% block content %}{% endblock %}
+  </main>
+  {% block footer %}
+  <footer class="site-footer">
+    <p>© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap contributors</a> (ODbL),
+      <a href="https://stadiamaps.com/" target="_blank" rel="noopener noreferrer">Stadia Maps</a>,
+      <a href="https://openmaptiles.org/" target="_blank" rel="noopener noreferrer">OpenMapTiles</a>,
+      <a href="https://www.geonames.org/" target="_blank" rel="noopener noreferrer">GeoNames</a> (CC BY 4.0)</p>
+  </footer>
+  {% endblock %}
+  <script src="/static/vendor/leaflet/leaflet.js"></script>
+  <script src="/static/js/api.js"></script>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

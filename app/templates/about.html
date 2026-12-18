@@ -1,0 +1,65 @@
+{% extends "base.html" %}
+{% from "_icons.html" import ico %}
+{% block title %}Про проєкт{% endblock %}
+{% block content %}
+<div class="content-wrap">
+  <h1 class="page-title">Про проєкт</h1>
+
+  <section class="info-card">
+    <h2>Призначення</h2>
+    <p>Вебзастосунок допомагає водієві швидко знайти найближчий автосервіс у Львівській області: показує відсортований за відстанню список і карту, дає змогу відфільтрувати сервіси за видом послуг і за тим, чи вони відчинені зараз, та прокласти маршрут.</p>
+  </section>
+
+  <section class="info-card">
+    <h2>Як працює пошук</h2>
+    <ul>
+      <li><strong>Точка пошуку.</strong> Її можна визначити геолокацією браузера, вибрати населений пункт у рядку пошуку або клацнути на карті. Якщо точка поза межами області, ви побачите попередження, але пошук усе одно виконається.</li>
+      <li><strong>Відстань.</strong> Обчислюється за формулою гаверсинуса (відстань по прямій, не по дорогах) і округлюється до 0,1 км. Попередньо сервіси відбираються в базі за обмежувальним прямокутником.</li>
+      <li><strong>Радіус.</strong> Від 1 до 100 км; типово 10 км.</li>
+      <li><strong>«Відчинено зараз».</strong> Графік роботи з OpenStreetMap розбирається за часовим поясом Europe/Kyiv. Якщо графіка немає або його не вдалося розпізнати, статус — «Графік невідомий», і такі сервіси приховуються лише за ввімкненого фільтра.</li>
+    </ul>
+  </section>
+
+  <section class="info-card">
+    <h2>Джерела даних і ліцензії</h2>
+    <ul>
+      <li><strong>Автосервіси</strong> — © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">учасники OpenStreetMap</a>, ліцензія <a href="https://opendatacommons.org/licenses/odbl/" target="_blank" rel="noopener noreferrer">ODbL</a>. Отримано через Overpass API (листопад 2026).</li>
+      <li><strong>Межі міст</strong> (для визначення населеного пункту сервісу) — © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">учасники OpenStreetMap</a>, ліцензія <a href="https://opendatacommons.org/licenses/odbl/" target="_blank" rel="noopener noreferrer">ODbL</a>. Отримано через Nominatim (листопад 2026).</li>
+      <li><strong>Населені пункти</strong> — <a href="https://www.geonames.org/" target="_blank" rel="noopener noreferrer">GeoNames</a>, ліцензія <a href="https://creativecommons.org/licenses/by/4.0/deed.uk" target="_blank" rel="noopener noreferrer">CC BY 4.0</a> (листопад 2026).</li>
+      <li><strong>Карта</strong> — підкладка <a href="https://stadiamaps.com/" target="_blank" rel="noopener noreferrer">Stadia Maps</a> «Alidade Smooth» у світлій темі та «Alidade Smooth Dark» у темній (© <a href="https://stadiamaps.com/" target="_blank" rel="noopener noreferrer">Stadia Maps</a>, © <a href="https://openmaptiles.org/" target="_blank" rel="noopener noreferrer">OpenMapTiles</a>, дані © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a>). Локально працює без ключа, для публікації сайту в Інтернеті потрібен безкоштовний акаунт Stadia. Бібліотека Leaflet (BSD-2-Clause).</li>
+      <li><strong>Супутникові знімки</strong> — Esri World Imagery (© Esri, Maxar, Earthstar Geographics) з накладеним шаром підписів населених пунктів Esri Reference; вмикаються кнопкою «Супутник» на карті.</li>
+    </ul>
+  </section>
+
+  <section class="info-card">
+    <h2>Обмеження</h2>
+    <ul>
+      <li>Лише близько 16 % сервісів мають у OpenStreetMap графік роботи, тому для решти статус «Графік невідомий».</li>
+      <li>Сервіси без назви в OSM отримують назву за видом закладу («СТО», «Шиномонтаж», «Автомийка» або «Автосервіс»).</li>
+      <li>Дані можуть бути неповними або застарілими; перед поїздкою телефонуйте.</li>
+    </ul>
+  </section>
+
+  <section class="info-card" id="contribute">
+    <h2>Як доповнити базу</h2>
+    <p>У відкритих даних OpenStreetMap бракує частини реальних автосервісів — наприклад, у Жовкві там є лише одна автомийка. Якщо ви знаєте сервіс, якого немає на карті, додайте його самі: на головній сторінці натисніть «Додати сервіс» (або пункт у меню ⋮), клацніть на карті місце, заповніть форму (назва й щонайменше один вид послуг обов'язкові) та збережіть. Нові сервіси з'являються на карті після перевірки адміністратором, з позначкою «Додано користувачем».</p>
+    <p>Дані, додані користувачами, можуть бути неточними. Для захисту від помилок і зловживань діють обмеження: точка має бути в межах Львівської області, дублікати поблизу відхиляються, з однієї адреси можна додати не більше 5 сервісів на годину.</p>
+  </section>
+
+  <section class="info-card" id="privacy">
+    <h2>Приватність</h2>
+    <ul>
+      <li>Ваше місцезнаходження використовується лише для пошуку найближчих сервісів.</li>
+      <li>На сервер координати надсилаються з точністю ≈ 100 м (округлені до 3 знаків після коми).</li>
+      <li>Сервер не зберігає місцезнаходження і не записує координати в журнал запитів.</li>
+      <li>Збережена точка пошуку лишається тільки у вашому браузері (localStorage). Стерти її можна кнопкою ✕ біля напису «Від:».</li>
+    </ul>
+  </section>
+
+  <section class="info-card">
+    <h2>Технології</h2>
+    <p>Python 3.12+, FastAPI, Jinja2, SQLAlchemy 2, SQLite, Pydantic v2; клієнт — HTML5, CSS3, JavaScript (ES2020) без фреймворків, Leaflet 1.9.</p>
+    <p><a class="action small" href="/docs">{{ ico("api") }}<span>Документація API (Swagger UI)</span></a></p>
+  </section>
+</div>
+{% endblock %}

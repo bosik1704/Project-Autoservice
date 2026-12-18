@@ -1,0 +1,47 @@
+{#- Іконки: макрос ico() для використання в шаблонах, спрайт sprite() підключається в base.html. -#}
+{% macro ico(name, cls="") -%}
+<svg class="ico {{ cls }}" aria-hidden="true" focusable="false"><use href="#i-{{ name }}"/></svg>
+{%- endmacro %}
+
+{% macro theme_toggle(cls="") -%}
+<button type="button" id="theme-toggle" class="icon-btn theme-toggle {{ cls }}" aria-pressed="false" aria-label="Темна тема" title="Темна тема">{{ ico("sun", "i-sun") }}{{ ico("moon", "i-moon") }}</button>
+{%- endmacro %}
+
+{% macro maptype_button() -%}
+<button type="button" id="maptype-btn" class="fab maptype-fab" aria-pressed="false" aria-label="Супутниковий вигляд" title="Супутник" data-maptype="scheme">
+  <svg class="maptype-ico maptype-ico-sat" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" fill="#2f5d3a"/><path d="M0 22c8-4 14 2 32-6v16H0z" fill="#1d3f5c"/><path d="M0 8c10 2 12 8 32 4V0H0z" fill="#587a45"/><path d="M6 32c6-10 14-14 26-14" fill="none" stroke="#d9c9a0" stroke-width="1.6"/></svg>
+  <svg class="maptype-ico maptype-ico-scheme" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" fill="#eef1e8"/><path d="M0 22c8-4 14 2 32-6v16H0z" fill="#a8d2ea"/><rect x="2" y="3" width="11" height="9" fill="#cfe5b8"/><path d="M0 14 32 6M14 0l6 32" stroke="#fff" stroke-width="3.4" fill="none"/><path d="M0 14 32 6M14 0l6 32" stroke="#f0b24b" stroke-width="1.4" fill="none"/></svg>
+  <span class="maptype-label sr-only">Супутник</span>
+</button>
+{%- endmacro %}
+
+{% macro sprite() -%}
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M22.7 19l-9.1-9.1c.9-2.3.4-5-1.5-6.9-2-2-5-2.4-7.4-1.3L9 6 6 9 1.6 4.7C.4 7.1.9 10.1 2.9 12.1c1.9 1.9 4.6 2.4 6.9 1.5l9.1 9.1c.4.4 1 .4 1.4 0l2.3-2.3c.5-.4.5-1.1.1-1.4z"/></symbol>
+    <symbol id="i-tyre" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="12" cy="12" r="2.2"/><path d="M12 9.8V5M14 13.1l4.1 2.4M10 13.1l-4.1 2.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 2.5c-3.5 4.4-6 7.6-6 10.8a6 6 0 0 0 12 0c0-3.2-2.5-6.4-6-10.8z"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"/></symbol>
+    <symbol id="i-help" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 17h-2v-2h2v2zm2.100-7.800-.9.900c-.7.700-1.200 1.300-1.200 2.700h-2v-.5c0-1.100.5-2.100 1.200-2.800l1.200-1.300c.4-.3.600-.8.600-1.300 0-1.100-.9-2-2-2s-2 .9-2 2H8c0-2.200 1.800-4 4-4s4 1.800 4 4c0 .9-.4 1.700-.9 2.300z"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><path d="M15.5 14h-.8l-.3-.3A6.5 6.5 0 1 0 14 15.5l.3.3v.8l5 5 1.5-1.5-5-5zm-6 0a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9z"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M19 6.4 17.6 5 12 10.6 6.4 5 5 6.4 10.6 12 5 17.6 6.4 19 12 13.4 17.6 19 19 17.6 13.4 12z"/></symbol>
+    <symbol id="i-locate" viewBox="0 0 24 24"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zm8.9 3A9 9 0 0 0 13 3.1V1h-2v2.1A9 9 0 0 0 3.1 11H1v2h2.1A9 9 0 0 0 11 20.9V23h2v-2.1a9 9 0 0 0 7.9-7.9H23v-2h-2.1zM12 19a7 7 0 1 1 0-14 7 7 0 0 1 0 14z"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="M7.4 9 12 13.6 16.6 9 18 10.4l-6 6-6-6z"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M1 21h22L12 2 1 21zm12-3h-2v-2h2v2zm0-4h-2v-4h2v4z"/></symbol>
+    <symbol id="i-more" viewBox="0 0 24 24"><path d="M12 8a2 2 0 1 0 0-4 2 2 0 0 0 0 4zm0 2a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm0 6a2 2 0 1 0 0 4 2 2 0 0 0 0-4z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.3 7 13 7 13s7-7.7 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+    <symbol id="i-route" viewBox="0 0 24 24"><path d="M21.7 11.3l-9-9a1 1 0 0 0-1.4 0l-9 9a1 1 0 0 0 0 1.4l9 9a1 1 0 0 0 1.4 0l9-9a1 1 0 0 0 0-1.4zM14 14.5V12h-4v3H8v-4a1 1 0 0 1 1-1h5V7.5l3.5 3.5-3.5 3.5z"/></symbol>
+    <symbol id="i-map" viewBox="0 0 24 24"><path d="M20.5 3l-.2.1L15 5.1 9 3 3.4 4.9c-.2.1-.4.3-.4.6v15a.5.5 0 0 0 .5.5l.2-.1L9 18.900l6 2.100 5.600-1.900c.2-.1.400-.3.400-.6V3.500a.5.5 0 0 0-.5-.5zM15 19l-6-2.100V5l6 2.100V19z"/></symbol>
+    <symbol id="i-back" viewBox="0 0 24 24"><path d="M20 11H7.800l5.600-5.600L12 4l-8 8 8 8 1.400-1.400L7.800 13H20z"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm.5 5v5.300l4.500 2.700-.8 1.300L11 13V7h1.500z"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></symbol>
+    <symbol id="i-api" viewBox="0 0 24 24"><path d="M9.400 16.600 4.800 12l4.600-4.600L8 6l-6 6 6 6 1.400-1.400zm5.200 0 4.600-4.600-4.600-4.600L16 6l6 6-6 6-1.400-1.400z"/></symbol>
+    <symbol id="i-logo" viewBox="0 0 24 24"><path d="M12 1.5a8 8 0 0 0-8 8c0 6.200 8 13 8 13s8-6.800 8-13a8 8 0 0 0-8-8z" fill="#FF6A13"/><g transform="translate(7.100 4.600) scale(.4)" fill="#1A1A1A"><path d="M22.700 19l-9.100-9.100c.9-2.300.4-5-1.500-6.900-2-2-5-2.400-7.400-1.300L9 6 6 9 1.600 4.700C.4 7.100.9 10.100 2.900 12.100c1.900 1.900 4.600 2.400 6.900 1.500l9.100 9.100c.4.4 1 .4 1.400 0l2.300-2.300c.5-.4.5-1.100.1-1.400z"/></g></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24"><path d="M18 16.1c-.8 0-1.5.3-2 .8l-7.100-4.200c.1-.2.1-.5.1-.7s0-.5-.1-.7L16 7.200c.5.5 1.200.8 2 .8 1.700 0 3-1.300 3-3s-1.300-3-3-3-3 1.300-3 3c0 .2 0 .5.1.7L8 9.900C7.500 9.400 6.800 9.100 6 9.100c-1.700 0-3 1.300-3 3s1.300 3 3 3c.8 0 1.500-.3 2-.8l7.100 4.200c-.1.200-.1.400-.1.600 0 1.600 1.300 2.900 2.900 2.900s2.900-1.300 2.900-2.900-1.200-3-2.800-3z"/></symbol>
+    <symbol id="i-sun"viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zM2 13h2a1 1 0 0 0 0-2H2a1 1 0 0 0 0 2zm18 0h2a1 1 0 0 0 0-2h-2a1 1 0 0 0 0 2zM11 2v2a1 1 0 0 0 2 0V2a1 1 0 0 0-2 0zm0 18v2a1 1 0 0 0 2 0v-2a1 1 0 0 0-2 0zM5.990 4.580a1 1 0 0 0-1.410 1.410l1.060 1.060a1 1 0 0 0 1.410-1.410L5.990 4.580zm12.370 12.370a1 1 0 0 0-1.410 1.410l1.060 1.060a1 1 0 0 0 1.410-1.410l-1.060-1.060zm1.060-10.960a1 1 0 0 0-1.410-1.410l-1.060 1.060a1 1 0 0 0 1.410 1.410l1.060-1.060zM7.050 18.360a1 1 0 0 0-1.410-1.410l-1.060 1.060a1 1 0 0 0 1.410 1.410l1.060-1.060z"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.360a5.389 5.389 0 0 1-4.400 2.260 5.403 5.403 0 0 1-3.140-9.800c-.44-.06-.9-.1-1.360-.1z"/></symbol>
+  </defs>
+</svg>
+{%- endmacro %}

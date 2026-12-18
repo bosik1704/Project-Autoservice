@@ -1,0 +1,27 @@
+{
+  "version": 0.6,
+  "osm3s": {"timestamp_osm_base": "2026-01-01T00:00:00Z"},
+  "elements": [
+    {"type": "node", "id": 1, "lat": 49.84, "lon": 24.03,
+     "tags": {"shop": "car_repair", "name": "СТО Альфа", "name:uk": "СТО «Альфа»",
+              "addr:street": "вулиця Городоцька", "addr:housenumber": "100", "addr:city": "Львів",
+              "phone": "+380322000001", "website": "https://alfa.example",
+              "opening_hours": "Mo-Fr 09:00-18:00"}},
+    {"type": "way", "id": 2, "center": {"lat": 49.35, "lon": 23.51},
+     "tags": {"shop": "car_repair", "name": "Бета", "addr:street": "вулиця Шевченка"}},
+    {"type": "node", "id": 3, "lat": 49.842, "lon": 24.031, "tags": {"shop": "car_repair"}},
+    {"type": "node", "id": 4, "lat": 49.8, "lon": 24.0, "tags": {"shop": "tyres"}},
+    {"type": "node", "id": 5, "lat": 49.83, "lon": 24.02, "tags": {"amenity": "car_wash"}},
+    {"type": "node", "id": 6, "lat": 49.36, "lon": 23.5,
+     "tags": {"shop": "car_repair", "name": "Мульті", "service:vehicle:diagnostics": "yes",
+              "service:vehicle:oil_change": "yes", "service:vehicle:tyres": "yes",
+              "service:vehicle:brakes": "no", "service:vehicle:unknown_thing": "yes",
+              "car_wash": "yes"}},
+    {"type": "node", "id": 7, "lat": 49.845, "lon": 24.04,
+     "tags": {"shop": "tyres", "name": "Колесо", "contact:phone": "+380671111111;+380672222222",
+              "contact:website": "https://koleso.example", "addr:housenumber": "5"}},
+    {"type": "node", "id": 8, "tags": {"shop": "car_repair", "name": "Без координат"}},
+    {"type": "node", "id": 1, "lat": 49.84, "lon": 24.03,
+     "tags": {"shop": "car_repair", "name": "Дублікат"}}
+  ]
+}

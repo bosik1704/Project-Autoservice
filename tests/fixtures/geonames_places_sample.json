@@ -1,0 +1,6 @@
+[
+  {"geonameid": 702550, "name": "Львів", "feature_code": "PPLA", "population": 986000, "lat": 49.8397, "lon": 24.0297},
+  {"geonameid": 709611, "name": "Дрогобич", "feature_code": "PPLA2", "population": 73682, "lat": 49.35, "lon": 23.5},
+  {"geonameid": 900001, "name": "Тестове", "feature_code": "PPL", "population": 100, "lat": 49.9, "lon": 23.8},
+  {"geonameid": 900002, "name": "Latinville", "feature_code": "PPL", "population": 50, "lat": 49.36, "lon": 23.5}
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "code": "repair",
+    "name_uk": "Ремонт авто (СТО)"
+  },
+  {
+    "code": "tyres",
+    "name_uk": "Шиномонтаж"
+  },
+  {
+    "code": "car_wash",
+    "name_uk": "Автомийка"
+  },
+  {
+    "code": "diagnostics",
+    "name_uk": "Діагностика"
+  },
+  {
+    "code": "oil_change",
+    "name_uk": "Заміна мастила"
+  },
+  {
+    "code": "body_repair",
+    "name_uk": "Кузовний ремонт"
+  },
+  {
+    "code": "electrical",
+    "name_uk": "Автоелектрик"
+  },
+  {
+    "code": "air_conditioning",
+    "name_uk": "Автокондиціонери"
+  },
+  {
+    "code": "glass",
+    "name_uk": "Автоскло"
+  },
+  {
+    "code": "brakes",
+    "name_uk": "Гальмівна система"
+  },
+  {
+    "code": "transmission",
+    "name_uk": "Трансмісія/КПП"
+  }
+]

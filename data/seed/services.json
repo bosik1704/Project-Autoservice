@@ -1,0 +1,9760 @@
+[
+  {
+    "osm_id": "node/994063668",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8194001,
+    "lon": 24.0031378,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/994063669",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8134899,
+    "lon": 23.9909536,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/1306819331",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Стрий",
+    "lat": 49.2688817,
+    "lon": 23.8723661,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair",
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/1306819333",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Стрий",
+    "lat": 49.2624319,
+    "lon": 23.8654143,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/1306820630",
+    "name": "Шиномонтаж",
+    "address": "Лесіва вулиця",
+    "settlement": "Стрий",
+    "lat": 49.2688939,
+    "lon": 23.867839,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair",
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/1426749343",
+    "name": "Ніко-Захід",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8638955,
+    "lon": 24.0377805,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/1625068310",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8001892,
+    "lon": 24.0690682,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/1655771844",
+    "name": "Балансування/шиномонтаж",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8210769,
+    "lon": 23.9881935,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/1655779701",
+    "name": "ОККО автомийка",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.80343,
+    "lon": 24.0089558,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/1725163870",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8232967,
+    "lon": 23.9248403,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/1740601954",
+    "name": "АвтоДімСервіс",
+    "address": "",
+    "settlement": "Дрогобич",
+    "lat": 49.3531724,
+    "lon": 23.5414002,
+    "phone": "+380 3244 15 495",
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/1740601955",
+    "name": "Автоолвік",
+    "address": "",
+    "settlement": "Трускавець",
+    "lat": 49.2863739,
+    "lon": 23.5133377,
+    "phone": "+380 96 748 5661",
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/1740602965",
+    "name": "Рандеву",
+    "address": "",
+    "settlement": "Дрогобич",
+    "lat": 49.3502313,
+    "lon": 23.5032711,
+    "phone": "+380 97 451 3667",
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/1740603425",
+    "name": "Vianor",
+    "address": "",
+    "settlement": "Дрогобич",
+    "lat": 49.3524892,
+    "lon": 23.5586935,
+    "phone": "+380 3244 17 001",
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/1791503713",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Борислав",
+    "lat": 49.2831456,
+    "lon": 23.4330094,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/1833917672",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Великий Любінь",
+    "lat": 49.7239815,
+    "lon": 23.7483574,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/1833918147",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Великий Любінь",
+    "lat": 49.7246231,
+    "lon": 23.7489538,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/1833924083",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Великий Любінь",
+    "lat": 49.724037,
+    "lon": 23.7483903,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/1833926032",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Великий Любінь",
+    "lat": 49.72435,
+    "lon": 23.7475641,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/1834911870",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Великий Любінь",
+    "lat": 49.7225016,
+    "lon": 23.7434593,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/2061641912",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8557054,
+    "lon": 23.9818695,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/2254729130",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Городок",
+    "lat": 49.7874925,
+    "lon": 23.7039316,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/2317314895",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Рудне",
+    "lat": 49.8150269,
+    "lon": 23.9172275,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/2351252054",
+    "name": "Корвет",
+    "address": "вулиця Михайла Драгоманова, 48-А",
+    "settlement": "Львів",
+    "lat": 49.8325434,
+    "lon": 24.0277219,
+    "phone": "+380 322 61 1324",
+    "website": "http://www.corvet.lviv.ua/",
+    "opening_hours": "Mo-Sa 09:00-18:00",
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/2428689351",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8144337,
+    "lon": 24.0527004,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/2428689413",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8138591,
+    "lon": 24.0546531,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/2428690299",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8138245,
+    "lon": 24.0529257,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/2511212368",
+    "name": "Автоцентр Плюс",
+    "address": "",
+    "settlement": "Дрогобич",
+    "lat": 49.3606068,
+    "lon": 23.5118803,
+    "phone": "+380 97 909 8282",
+    "website": null,
+    "opening_hours": "Mo-Su 09:30-18:00",
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/2524907143",
+    "name": "Шипшина",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8017806,
+    "lon": 23.9802116,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/2598646730",
+    "name": "Soft",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8479372,
+    "lon": 24.0228154,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/2800006268",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8618993,
+    "lon": 23.9915802,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/2800682812",
+    "name": "Нептун",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8513958,
+    "lon": 24.0230252,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/2852302817",
+    "name": "Автосервіс",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.864304,
+    "lon": 24.0172477,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair",
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/2866738253",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8471295,
+    "lon": 24.0213028,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/2878872140",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Городок",
+    "lat": 49.787015,
+    "lon": 23.6933717,
+    "phone": "+380 67 374 7672",
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/2878883523",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Городок",
+    "lat": 49.7600265,
+    "lon": 23.643977,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/2907973132",
+    "name": "Авто Шрот Стрий",
+    "address": "Львівська вулиця, 173",
+    "settlement": "Стрий",
+    "lat": 49.2724584,
+    "lon": 23.8700712,
+    "phone": "+380 93 751 5383",
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/2969037340",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.816735,
+    "lon": 24.0627469,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/2993730306",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Підгороднє",
+    "lat": 49.7861634,
+    "lon": 24.9250541,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/2995642425",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Золочів",
+    "lat": 49.7942246,
+    "lon": 24.8955493,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/2995642478",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Золочів",
+    "lat": 49.7944497,
+    "lon": 24.8937568,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/2995642485",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Золочів",
+    "lat": 49.7944272,
+    "lon": 24.8935658,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/3104502763",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8322236,
+    "lon": 23.9759887,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/3104502764",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8326758,
+    "lon": 23.976425,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/3120514798",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Стрий",
+    "lat": 49.2516547,
+    "lon": 23.8463096,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/3314697670",
+    "name": "Автосервіс з мийкою",
+    "address": "",
+    "settlement": "Гута",
+    "lat": 49.2275442,
+    "lon": 23.3252596,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/3314827235",
+    "name": "Автолазня",
+    "address": "",
+    "settlement": "Дрогобич",
+    "lat": 49.3694008,
+    "lon": 23.5160372,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/3355778275",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8714228,
+    "lon": 23.9301491,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/3425538073",
+    "name": "Зелена миля",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8162552,
+    "lon": 24.0621939,
+    "phone": "+380 68 700 9978",
+    "website": null,
+    "opening_hours": "24/7",
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/3425579819",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8163057,
+    "lon": 24.0625175,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/3428275259",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8010468,
+    "lon": 24.0201705,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/3428275260",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8009464,
+    "lon": 24.0201693,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/3428467406",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8123453,
+    "lon": 23.9853262,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair",
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/3466121415",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Олесько",
+    "lat": 49.9627587,
+    "lon": 24.8976274,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/3506000813",
+    "name": "ПАТ \"Галичина-Авто\"",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8238694,
+    "lon": 23.9266652,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/3510491614",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Дрогобич",
+    "lat": 49.339032,
+    "lon": 23.5106691,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/3510491616",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Дрогобич",
+    "lat": 49.3394656,
+    "lon": 23.5106299,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/3510491617",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Дрогобич",
+    "lat": 49.3394074,
+    "lon": 23.5107963,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/3589039230",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.7862372,
+    "lon": 24.0716581,
+    "phone": null,
+    "website": null,
+    "opening_hours": "10:00-20:00",
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/3589046853",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.7920475,
+    "lon": 24.0720413,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/3668591484",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Рудки",
+    "lat": 49.6560844,
+    "lon": 23.4897481,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/3668591486",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Рудки",
+    "lat": 49.6557867,
+    "lon": 23.4872707,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/3673907131",
+    "name": "Оглядова канава",
+    "address": "",
+    "settlement": "Суховоля",
+    "lat": 49.8351294,
+    "lon": 23.8342755,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/3680220615",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Рудне",
+    "lat": 49.8274562,
+    "lon": 23.9102518,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/3680222253",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Рудне",
+    "lat": 49.8273766,
+    "lon": 23.9103618,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/3700108280",
+    "name": "Ремонт автомобілів",
+    "address": "",
+    "settlement": "Рудки",
+    "lat": 49.6510007,
+    "lon": 23.4955348,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/3708222531",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8154385,
+    "lon": 24.0142504,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/3712169125",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8185561,
+    "lon": 24.0198717,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/3712422108",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8140689,
+    "lon": 24.016936,
+    "phone": null,
+    "website": null,
+    "opening_hours": "\"за призначенням\"",
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/3712851706",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8298823,
+    "lon": 23.9966653,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/3720263255",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8309334,
+    "lon": 23.9673636,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/3720263256",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8318122,
+    "lon": 23.9848674,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/3738655691",
+    "name": "Автосервіс Баланс",
+    "address": "Кульпарківська вулиця",
+    "settlement": "Львів",
+    "lat": 49.8319319,
+    "lon": 23.9904846,
+    "phone": null,
+    "website": null,
+    "opening_hours": "09:00-18:00",
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/3783793859",
+    "name": "АвтоАкваПарк",
+    "address": "",
+    "settlement": "Трускавець",
+    "lat": 49.2811603,
+    "lon": 23.5157869,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/3785273888",
+    "name": "Автозапчастини",
+    "address": "",
+    "settlement": "Меденичі",
+    "lat": 49.4256221,
+    "lon": 23.7478383,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/3819449551",
+    "name": "Автоцентр \"Говерла\"",
+    "address": "",
+    "settlement": "Дрогобич",
+    "lat": 49.3478438,
+    "lon": 23.5143543,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/3825208095",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Стрий",
+    "lat": 49.2585217,
+    "lon": 23.8482278,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/3830970133",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Рудня",
+    "lat": 49.5250348,
+    "lon": 23.1835559,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/3830970134",
+    "name": "Аквамарин",
+    "address": "",
+    "settlement": "Рудня",
+    "lat": 49.5250983,
+    "lon": 23.1836279,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/3890936688",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Старий Самбір",
+    "lat": 49.4435821,
+    "lon": 22.9998488,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/3890936693",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Бачина",
+    "lat": 49.4531232,
+    "lon": 23.0129997,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/3890936694",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Бачина",
+    "lat": 49.4530747,
+    "lon": 23.0131982,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/3910681096",
+    "name": "Lux wash",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.7941149,
+    "lon": 24.0544039,
+    "phone": null,
+    "website": null,
+    "opening_hours": "24/7",
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/3953678402",
+    "name": "Автосервіс",
+    "address": "",
+    "settlement": "Андріївка",
+    "lat": 49.8824973,
+    "lon": 24.6303663,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4109091894",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Стрий",
+    "lat": 49.2605061,
+    "lon": 23.8098456,
+    "phone": null,
+    "website": null,
+    "opening_hours": "Mo-Sa 09:00-18:00",
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/4109095191",
+    "name": "Автосервіс",
+    "address": "",
+    "settlement": "Стрий",
+    "lat": 49.2434823,
+    "lon": 23.8490755,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair",
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/4176924196",
+    "name": "Шиномонтаж",
+    "address": "вулиця Горішня Брама",
+    "settlement": "Дрогобич",
+    "lat": 49.3485522,
+    "lon": 23.4869557,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4188962477",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Городок",
+    "lat": 49.7892923,
+    "lon": 23.6614412,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4228364589",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Перемишляни",
+    "lat": 49.6719617,
+    "lon": 24.5608537,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/4232337091",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Рудне",
+    "lat": 49.8746994,
+    "lon": 23.8848853,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/4232346489",
+    "name": "Престиж",
+    "address": "",
+    "settlement": "Рудне",
+    "lat": 49.8744871,
+    "lon": 23.884901,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4258115192",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8620461,
+    "lon": 23.991454,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/4267007620",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8443175,
+    "lon": 23.9674363,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/4278831391",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Пустомити",
+    "lat": 49.7223216,
+    "lon": 23.9033366,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/4282221499",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8336792,
+    "lon": 23.9820177,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4290059401",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Сапіжанка",
+    "lat": 50.0818347,
+    "lon": 24.3335019,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/4294510356",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Дрогобич",
+    "lat": 49.3778978,
+    "lon": 23.5250003,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4302896150",
+    "name": "Гаражний Кооператив",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8631999,
+    "lon": 23.9482633,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4313556679",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Жовтанці",
+    "lat": 49.9869018,
+    "lon": 24.243845,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/4314224189",
+    "name": "Електрон СТО",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8417921,
+    "lon": 23.9990154,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4324585791",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Дрогобич",
+    "lat": 49.3549118,
+    "lon": 23.50617,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4334116093",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Рава-Руська",
+    "lat": 50.2321424,
+    "lon": 23.6215268,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4334151596",
+    "name": "Автомийка",
+    "address": "Вокзальна вулиця",
+    "settlement": "Рава-Руська",
+    "lat": 50.2332943,
+    "lon": 23.6327702,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/4336789591",
+    "name": "СТО - Шиномонтаж",
+    "address": "",
+    "settlement": "Радехів",
+    "lat": 50.286768,
+    "lon": 24.6312541,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4345323392",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8016488,
+    "lon": 24.0231239,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/4347528004",
+    "name": "Будматерiали",
+    "address": "",
+    "settlement": "Стрілки",
+    "lat": 49.3362969,
+    "lon": 22.990803,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/4352206589",
+    "name": "NeoGaz Львів",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.810646,
+    "lon": 24.0568996,
+    "phone": "+380 96 677 7097",
+    "website": "https://neogaz.com.ua/",
+    "opening_hours": "Mo-Fr 10:00-22:00,Sa 10:00-15:00",
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4359324794",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Дукля",
+    "lat": 49.8735629,
+    "lon": 23.5043988,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/4364689289",
+    "name": "Файна мийка",
+    "address": "Луганська вулиця, 18",
+    "settlement": "Львів",
+    "lat": 49.8073473,
+    "lon": 24.0460051,
+    "phone": null,
+    "website": "https://www.fajnamyjka.com.ua/",
+    "opening_hours": "24/7",
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/4373272645",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Солонка",
+    "lat": 49.7683664,
+    "lon": 24.020487,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/4373276616",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Зубра",
+    "lat": 49.7660944,
+    "lon": 24.057984,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/4389645189",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8117439,
+    "lon": 24.0154524,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4406617205",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Брюховичі",
+    "lat": 49.8981729,
+    "lon": 23.9623452,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/4420650766",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Броди",
+    "lat": 50.0867583,
+    "lon": 25.1343163,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/4421716881",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.808711,
+    "lon": 24.0161904,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/4428677890",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Трускавець",
+    "lat": 49.2858683,
+    "lon": 23.5147379,
+    "phone": null,
+    "website": null,
+    "opening_hours": "Mo-Sa 09:00-18:00",
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4432970036",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Броди",
+    "lat": 50.0750733,
+    "lon": 25.1411794,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/4440378490",
+    "name": "СТО",
+    "address": "Зелена вулиця, 67",
+    "settlement": "Львів",
+    "lat": 49.8312066,
+    "lon": 24.0440324,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4457227091",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Лопушанка-Хомина",
+    "lat": 49.3177563,
+    "lon": 22.9550178,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4462810189",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8693501,
+    "lon": 24.0260976,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4467940190",
+    "name": "СТО",
+    "address": "Варшавська вулиця, 1",
+    "settlement": "Львів",
+    "lat": 49.8552337,
+    "lon": 24.0142159,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4478077189",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Старий Самбір",
+    "lat": 49.4533971,
+    "lon": 23.0062203,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4529245728",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.804278,
+    "lon": 24.0631085,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4529897989",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.7899253,
+    "lon": 24.0159758,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4530605491",
+    "name": "Автомайстерня",
+    "address": "",
+    "settlement": "Дрогобич",
+    "lat": 49.3646901,
+    "lon": 23.4783408,
+    "phone": null,
+    "website": null,
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4534851790",
+    "name": "Автосервіс \"Комфорт\"",
+    "address": "Артищівська вулиця, 1-А",
+    "settlement": "Городок",
+    "lat": 49.7847723,
+    "lon": 23.676424,
+    "phone": "+380 96 366 4433",
+    "website": "http://sto_komfort.com.ua",
+    "opening_hours": "Mo-Fr 09:00-19:00",
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4538586395",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.7862039,
+    "lon": 24.0768077,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4538962818",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Вінники",
+    "lat": 49.8187676,
+    "lon": 24.1611121,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4540717416",
+    "name": "Шини б/в з Європи",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8198248,
+    "lon": 23.9888232,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/4541588752",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8010156,
+    "lon": 24.0406294,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/4557711395",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8181534,
+    "lon": 23.9763712,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4558640089",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Торчиновичі",
+    "lat": 49.4682591,
+    "lon": 23.0596411,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4570270318",
+    "name": "вулканізація",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8347198,
+    "lon": 23.9756459,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/4571891963",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8506599,
+    "lon": 24.0259824,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/4586989492",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Лішня",
+    "lat": 49.3744703,
+    "lon": 23.4644629,
+    "phone": null,
+    "website": null,
+    "opening_hours": "Mo-Sa 09:00-18:00",
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/4587848690",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Шептицький",
+    "lat": 50.3912531,
+    "lon": 24.2299282,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4587883369",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Зубра",
+    "lat": 49.7810562,
+    "lon": 24.0521169,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/4587897795",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Шептицький",
+    "lat": 50.3822183,
+    "lon": 24.21317,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4602151204",
+    "name": "Сервіс-Авто-Плюс",
+    "address": "Тернопільська вулиця, 17",
+    "settlement": "Львів",
+    "lat": 49.8105052,
+    "lon": 24.0355442,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4661111292",
+    "name": "LuxWash",
+    "address": "",
+    "settlement": "Добряни",
+    "lat": 49.2831502,
+    "lon": 23.8782925,
+    "phone": null,
+    "website": null,
+    "opening_hours": "24/7",
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/4663064891",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Перемишляни",
+    "lat": 49.6707173,
+    "lon": 24.5582073,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/4671981089",
+    "name": "ЛАГУНА",
+    "address": "вулиця Сергія Боткіна",
+    "settlement": "Львів",
+    "lat": 49.815107,
+    "lon": 23.9917549,
+    "phone": "+380 67 314 4813",
+    "website": null,
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4718378789",
+    "name": "Автомийка самообслуговування",
+    "address": "",
+    "settlement": "Солонка",
+    "lat": 49.7634594,
+    "lon": 24.0139451,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/4718642689",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Солонка",
+    "lat": 49.76317,
+    "lon": 24.0138924,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4718642990",
+    "name": "АТЛ Автосервіс",
+    "address": "Наукова вулиця",
+    "settlement": "Львів",
+    "lat": 49.8032928,
+    "lon": 24.0099704,
+    "phone": "+380 322 64 5555",
+    "website": "https://atl.ua/network/lvov/ul-nauchnaya-2-b-103",
+    "opening_hours": "Mo-Fr 09:00-20:00;Sa 09:00-18:00",
+    "types": [
+      "air_conditioning",
+      "diagnostics",
+      "oil_change",
+      "repair",
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/4718751889",
+    "name": "Шино монтаж",
+    "address": "вулиця Професора Петра Буйка",
+    "settlement": "Львів",
+    "lat": 49.8130918,
+    "lon": 24.0328915,
+    "phone": null,
+    "website": null,
+    "opening_hours": "Mo-Sa 09:00-18:00",
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4719740392",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.801686,
+    "lon": 24.023058,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4719765992",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8003517,
+    "lon": 24.0690771,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4723170799",
+    "name": "Тонування автоскла",
+    "address": "вулиця Петра Калнишевського, 5",
+    "settlement": "Самбір",
+    "lat": 49.5171522,
+    "lon": 23.1868537,
+    "phone": "+380 96 369 2726",
+    "website": "https://m.vk.com/club54587090",
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4725682396",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8530582,
+    "lon": 24.0157517,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4725857190",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8042638,
+    "lon": 23.9979996,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/4726010889",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8178509,
+    "lon": 23.9824532,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4726131790",
+    "name": "Автоскло \"Анна\"",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.7840917,
+    "lon": 24.0128311,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4727693596",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8227396,
+    "lon": 23.9830512,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/4727740093",
+    "name": "Шиномонтаж, вулканізація",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8092118,
+    "lon": 23.9760913,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair",
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/4731724221",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8288479,
+    "lon": 24.0112296,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/4731724321",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8289273,
+    "lon": 24.0112131,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4735963388",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.7901428,
+    "lon": 24.0600273,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4756029572",
+    "name": "СТО SsangYong",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8231887,
+    "lon": 23.9861367,
+    "phone": null,
+    "website": null,
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4761601221",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.815131,
+    "lon": 23.9604053,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4764011324",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Скнилів",
+    "lat": 49.7880165,
+    "lon": 23.9441619,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4764011822",
+    "name": "Автосервіс",
+    "address": "",
+    "settlement": "Скнилів",
+    "lat": 49.787989,
+    "lon": 23.9442274,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4772981817",
+    "name": "Black Style",
+    "address": "вулиця Осипа Турянського, 5-Б",
+    "settlement": "Львів",
+    "lat": 49.8480425,
+    "lon": 24.0022074,
+    "phone": "+380686181220",
+    "website": null,
+    "opening_hours": "Mo-Sa 09:00-18:00",
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/4776510098",
+    "name": "Автосервіс",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8669457,
+    "lon": 23.9561514,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair",
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/4779800851",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8246449,
+    "lon": 24.0507329,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4796580011",
+    "name": "Видалення вмятин без фарбування ASO",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8411273,
+    "lon": 23.9834654,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4798922121",
+    "name": "АЗС",
+    "address": "вулиця Клима Савури, 2-Б",
+    "settlement": "Стрий",
+    "lat": 49.2662356,
+    "lon": 23.8761319,
+    "phone": null,
+    "website": null,
+    "opening_hours": "24/7",
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4805664821",
+    "name": "СТО",
+    "address": "Поліська вулиця",
+    "settlement": "Малехів",
+    "lat": 49.8756623,
+    "lon": 24.0657045,
+    "phone": "+380 93 536 5464",
+    "website": null,
+    "opening_hours": "Mo-Su 09:00-18:00",
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4818087621",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Борислав",
+    "lat": 49.2827598,
+    "lon": 23.4504902,
+    "phone": "+380 93 559 7681",
+    "website": null,
+    "opening_hours": "Mo-Su 08:00-20:00",
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/4822623105",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Славське",
+    "lat": 48.8340846,
+    "lon": 23.4500589,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4839125595",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.849442,
+    "lon": 23.9700751,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/4839652771",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8011455,
+    "lon": 24.0201717,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/4853582286",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8115312,
+    "lon": 23.9827251,
+    "phone": "+380 67 760 1538",
+    "website": null,
+    "opening_hours": "Mo-Sa 09:00-13:00, 14:00-18:00",
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4856387355",
+    "name": "Ремонт глушників",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8144246,
+    "lon": 23.9895198,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4856387356",
+    "name": "Автоелектрика, комп'ютерна діагностика",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.814355,
+    "lon": 23.98966,
+    "phone": null,
+    "website": "0679325049",
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4856387357",
+    "name": "вулканізація",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8144921,
+    "lon": 23.9897022,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/4856387358",
+    "name": "Автомайстерня",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8144363,
+    "lon": 23.9896841,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4864277921",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8679032,
+    "lon": 24.0156717,
+    "phone": null,
+    "website": null,
+    "opening_hours": "24/7",
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/4897900022",
+    "name": "Сто + Автозапчастини",
+    "address": "вулиця Романа Шухевича",
+    "settlement": "Золочів",
+    "lat": 49.8089485,
+    "lon": 24.8984146,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4902954024",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8415381,
+    "lon": 24.0094042,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/4927009714",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Пасіки-Зубрицькі",
+    "lat": 49.7653962,
+    "lon": 24.1095438,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/4927513721",
+    "name": "4х4",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8397091,
+    "lon": 24.0623722,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4942489087",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.80081,
+    "lon": 24.0463029,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/4952288621",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8299435,
+    "lon": 23.9430567,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4953991522",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Самбір",
+    "lat": 49.5059222,
+    "lon": 23.1952777,
+    "phone": null,
+    "website": null,
+    "opening_hours": "Mo-Su 09:00-17:00",
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/4953992624",
+    "name": "Ігор",
+    "address": "",
+    "settlement": "Самбір",
+    "lat": 49.5069425,
+    "lon": 23.2009197,
+    "phone": "+380 67 772 5632",
+    "website": null,
+    "opening_hours": "Mo-Su 09:00-22:00",
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4954010530",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Задністря",
+    "lat": 49.5108927,
+    "lon": 23.1788354,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/4972144095",
+    "name": "Шиномонтаж",
+    "address": "Стрийська вулиця, 14-А",
+    "settlement": "Любинці",
+    "lat": 49.1514105,
+    "lon": 23.7039617,
+    "phone": null,
+    "website": null,
+    "opening_hours": "Mo-Su 09:00-21:00",
+    "types": [
+      "repair",
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/4974278700",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Броди",
+    "lat": 50.0577233,
+    "lon": 25.1476207,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/4977086521",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8297873,
+    "lon": 23.942188,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/5011832012",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Броди",
+    "lat": 50.084218,
+    "lon": 25.146604,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/5011832015",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Броди",
+    "lat": 50.0748071,
+    "lon": 25.1395163,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/5014862999",
+    "name": "Колона мийки",
+    "address": "",
+    "settlement": "Броди",
+    "lat": 50.0856464,
+    "lon": 25.1400393,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/5017644124",
+    "name": "Шиномонтаж",
+    "address": "Дрогобицька вулиця",
+    "settlement": "Лішня",
+    "lat": 49.3711735,
+    "lon": 23.4735776,
+    "phone": null,
+    "website": null,
+    "opening_hours": "Mo-Sa 09:00-20:00",
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/5039640064",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Броди",
+    "lat": 50.0959452,
+    "lon": 25.1539849,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/5071918722",
+    "name": "Арал",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8047857,
+    "lon": 24.0637442,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/5116216321",
+    "name": "Автомийка",
+    "address": "Львівська вулиця",
+    "settlement": "Радехів",
+    "lat": 50.2668147,
+    "lon": 24.6173165,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/5116216322",
+    "name": "Шиномонтаж",
+    "address": "Львівська вулиця",
+    "settlement": "Радехів",
+    "lat": 50.2668695,
+    "lon": 24.6174005,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/5116216421",
+    "name": "Автосервіс",
+    "address": "Львівська вулиця",
+    "settlement": "Радехів",
+    "lat": 50.2679131,
+    "lon": 24.6166123,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/5176945425",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Городок",
+    "lat": 49.7647387,
+    "lon": 23.6421342,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/5176984846",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Городок",
+    "lat": 49.7904363,
+    "lon": 23.7209509,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/5176984847",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Городок",
+    "lat": 49.7903532,
+    "lon": 23.7211065,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/5194661921",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8013142,
+    "lon": 24.0716474,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/5227140941",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Стрий",
+    "lat": 49.2416215,
+    "lon": 23.8352975,
+    "phone": null,
+    "website": null,
+    "opening_hours": "24/7",
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/5237937822",
+    "name": "СТО",
+    "address": "вулиця Олександра Мишуги, 35",
+    "settlement": "Радехів",
+    "lat": 50.2889665,
+    "lon": 24.6361375,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/5237937922",
+    "name": "Автомойка",
+    "address": "вулиця Олександра Мишуги, 35",
+    "settlement": "Радехів",
+    "lat": 50.2889892,
+    "lon": 24.6360504,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/5285785694",
+    "name": "Autoservice",
+    "address": "",
+    "settlement": "Жовтанці",
+    "lat": 49.9948607,
+    "lon": 24.2278176,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/5290176833",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8460466,
+    "lon": 23.9856756,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/5309321221",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Лішня",
+    "lat": 49.3773093,
+    "lon": 23.4480514,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/5322308543",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8671274,
+    "lon": 24.0436375,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/5357079722",
+    "name": "Автосервіс,Шиномонтаж",
+    "address": "вулиця Євгена Патона, 4",
+    "settlement": "Львів",
+    "lat": 49.8226358,
+    "lon": 23.9567874,
+    "phone": "+380 98 771 4865",
+    "website": "https://vse-sto.com.ua/sto/12140-lviv-vul-patona-4/",
+    "opening_hours": "Mo-Fr 08:30-19:00",
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/5357079824",
+    "name": "Автосервіс, Шиномонтаж",
+    "address": "Стрийська вулиця",
+    "settlement": "Львів",
+    "lat": 49.7983019,
+    "lon": 24.0159262,
+    "phone": "+380 97 516 5464",
+    "website": "https://vse-sto.com.ua/sto/12136-strijska-202-za-skajparkom-na-teritorii-stojanki/",
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa 09:00-15:00",
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/5618281254",
+    "name": "Ремонт моторів",
+    "address": "",
+    "settlement": "Доброгостів",
+    "lat": 49.2594649,
+    "lon": 23.6060289,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/5629032937",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8105267,
+    "lon": 23.9704191,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/5669826501",
+    "name": "Шиномонтаж",
+    "address": "вулиця Данила Галицького, 2",
+    "settlement": "Борислав",
+    "lat": 49.2861721,
+    "lon": 23.417164,
+    "phone": null,
+    "website": null,
+    "opening_hours": "Mo-Su 09:00-18:00",
+    "types": [
+      "repair",
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/5725666721",
+    "name": "Авто-Разом",
+    "address": "",
+    "settlement": "Дрогобич",
+    "lat": 49.3567696,
+    "lon": 23.5263636,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/5725668422",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Дрогобич",
+    "lat": 49.3568969,
+    "lon": 23.5266769,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/5725674322",
+    "name": "Ремонт авто",
+    "address": "",
+    "settlement": "Дрогобич",
+    "lat": 49.3545013,
+    "lon": 23.5423049,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/5745132589",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8631203,
+    "lon": 24.0513491,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/5825193556",
+    "name": "LuxWash",
+    "address": "",
+    "settlement": "Дрогобич",
+    "lat": 49.3618845,
+    "lon": 23.4889088,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/5844122300",
+    "name": "H2O",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8330907,
+    "lon": 24.0251317,
+    "phone": "+380 68 842 9922",
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/5911796534",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Красне",
+    "lat": 49.9098506,
+    "lon": 24.6238053,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/5911796535",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Красне",
+    "lat": 49.9098657,
+    "lon": 24.6236893,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/5922699991",
+    "name": "СТО, Автозапчастини",
+    "address": "",
+    "settlement": "Красне",
+    "lat": 49.9287788,
+    "lon": 24.6188432,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/5926590526",
+    "name": "Автомайстерня",
+    "address": "",
+    "settlement": "Дрогобич",
+    "lat": 49.3431552,
+    "lon": 23.4971384,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/5988177940",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Бартатів",
+    "lat": 49.8045341,
+    "lon": 23.8159329,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/6047259069",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Буськ",
+    "lat": 49.9646787,
+    "lon": 24.6096392,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/6130551390",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8019397,
+    "lon": 24.0497094,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/6130552410",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8019397,
+    "lon": 24.0493922,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/6130552933",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.801937,
+    "lon": 24.0492686,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/6167795044",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8089791,
+    "lon": 24.0194931,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/6171719387",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.860165,
+    "lon": 24.0513816,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/6171719441",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8016359,
+    "lon": 24.0735203,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/6171752167",
+    "name": "Автосервіс Фаетон",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8474579,
+    "lon": 24.0228939,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/6177149770",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Сокаль",
+    "lat": 50.4734334,
+    "lon": 24.2897733,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/6252637612",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8491148,
+    "lon": 23.9970669,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/6304533343",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Броди",
+    "lat": 50.0921024,
+    "lon": 25.1501217,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/6304533344",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Броди",
+    "lat": 50.0578569,
+    "lon": 25.1477029,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/6304533345",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Броди",
+    "lat": 50.0579154,
+    "lon": 25.1479143,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/6319133777",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8624944,
+    "lon": 24.0566519,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/6346627564",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8185445,
+    "lon": 24.0423574,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/6369738602",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.828086,
+    "lon": 23.9521508,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/6425009585",
+    "name": "Автоелектроніка Львів",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8106802,
+    "lon": 24.0568906,
+    "phone": "+380 67 717 5491",
+    "website": null,
+    "opening_hours": "Mo-Fr 10:00-19:00",
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/6428544296",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8109001,
+    "lon": 24.0527083,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/6428544297",
+    "name": "Шиномобіль",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8107033,
+    "lon": 24.0541303,
+    "phone": "+380973348181",
+    "website": null,
+    "opening_hours": "Mo-Fr 09:00-21:00; Sa 09:00-18:00",
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/6428544298",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8106913,
+    "lon": 24.0542517,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/6430117081",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8107307,
+    "lon": 24.0538581,
+    "phone": null,
+    "website": null,
+    "opening_hours": "Mo-Su 09:00-22:00",
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/6433900000",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Броди",
+    "lat": 50.0726002,
+    "lon": 25.1415145,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/6472436366",
+    "name": "Шіпшина",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8686265,
+    "lon": 24.0287178,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/6472436367",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.868482,
+    "lon": 24.0287902,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/6481722364",
+    "name": "Автосфера",
+    "address": "",
+    "settlement": "Меденичі",
+    "lat": 49.4286411,
+    "lon": 23.7570786,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/6485485947",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8091052,
+    "lon": 24.0773757,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/6485485948",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8089608,
+    "lon": 24.0777596,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/6492040693",
+    "name": "DE MAX",
+    "address": "",
+    "settlement": "Борислав",
+    "lat": 49.2942786,
+    "lon": 23.4161444,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/6503750736",
+    "name": "Lux Wash",
+    "address": "",
+    "settlement": "Мостиська",
+    "lat": 49.7934168,
+    "lon": 23.1385965,
+    "phone": null,
+    "website": null,
+    "opening_hours": "24/7",
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/6615756686",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Новояворівськ",
+    "lat": 49.9248736,
+    "lon": 23.5705874,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/6680155215",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8184679,
+    "lon": 24.0424378,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/6709981085",
+    "name": "Ssang Yong",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8231819,
+    "lon": 23.9861343,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/6709981185",
+    "name": "КарданСервіс",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.7825153,
+    "lon": 24.0746885,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/6772768117",
+    "name": "Автолюкс",
+    "address": "",
+    "settlement": "Радехів",
+    "lat": 50.2851656,
+    "lon": 24.628195,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/6860578885",
+    "name": "Майстерня авто краси детейлінг центер",
+    "address": "",
+    "settlement": "Сокільники",
+    "lat": 49.7836494,
+    "lon": 23.9704537,
+    "phone": null,
+    "website": null,
+    "opening_hours": "Mo-Sa 08:00-19:00",
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/6867917785",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Новояворівськ",
+    "lat": 49.9274252,
+    "lon": 23.5799328,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/6920693290",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Золочів",
+    "lat": 49.8090121,
+    "lon": 24.9110636,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/6920693300",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Золочів",
+    "lat": 49.8096449,
+    "lon": 24.9079674,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/7018992093",
+    "name": "Сто на 100",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8267884,
+    "lon": 23.992197,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/7078022572",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Сілець",
+    "lat": 50.3088323,
+    "lon": 24.2081681,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/7084117464",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Соснівка",
+    "lat": 50.2925007,
+    "lon": 24.2541672,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/7084623873",
+    "name": "СТО",
+    "address": "вулиця Івана Франка, 8",
+    "settlement": "Шептицький",
+    "lat": 50.3813177,
+    "lon": 24.230419,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/7096550096",
+    "name": "Автомийка Lux Wash",
+    "address": "",
+    "settlement": "Дрогобич",
+    "lat": 49.3519856,
+    "lon": 23.5394091,
+    "phone": null,
+    "website": null,
+    "opening_hours": "24/7",
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/7103339549",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Новояворівськ",
+    "lat": 49.9307861,
+    "lon": 23.5800776,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/7103339550",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Новояворівськ",
+    "lat": 49.931032,
+    "lon": 23.5801339,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/7237608193",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Куликів",
+    "lat": 49.9726896,
+    "lon": 24.0739425,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/7259082773",
+    "name": "ShopCar",
+    "address": "",
+    "settlement": "Дрогобич",
+    "lat": 49.3514325,
+    "lon": 23.5208275,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/7310145724",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Золочів",
+    "lat": 49.8088028,
+    "lon": 24.8899745,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/7366070289",
+    "name": "Автобаня",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8438343,
+    "lon": 23.9794327,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/7368369383",
+    "name": "У Семена",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8460258,
+    "lon": 23.9852987,
+    "phone": "+380 67 722 2445",
+    "website": null,
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/7368390892",
+    "name": "Євромийка",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8458425,
+    "lon": 23.9853457,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/7368390893",
+    "name": "AutoMAX",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8458303,
+    "lon": 23.9857373,
+    "phone": "+380 68 889 4620",
+    "website": "https://automax.com.ua/",
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/7368396000",
+    "name": "Ремонт стартерів і генераторів",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8459324,
+    "lon": 23.9853162,
+    "phone": "+380 67 977 2466",
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/7619234487",
+    "name": "Автосервіс",
+    "address": "",
+    "settlement": "Ходорів",
+    "lat": 49.3976735,
+    "lon": 24.3346327,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair",
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/7623015186",
+    "name": "Петегерич і Ко",
+    "address": "",
+    "settlement": "Борислав",
+    "lat": 49.3017485,
+    "lon": 23.4181445,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/7650983758",
+    "name": "Шинний центр",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8015636,
+    "lon": 24.0429917,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/7650983759",
+    "name": "Заміна олив",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8013337,
+    "lon": 24.0421233,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/7656897120",
+    "name": "Шипшина",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8409286,
+    "lon": 24.0385221,
+    "phone": "+380 97 420 9797",
+    "website": "https://shyp-shyna.com.ua/",
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/7675832002",
+    "name": "Vianor",
+    "address": "",
+    "settlement": "Стрий",
+    "lat": 49.2695875,
+    "lon": 23.8739509,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/7675832003",
+    "name": "Автомийка Окко",
+    "address": "",
+    "settlement": "Стрий",
+    "lat": 49.2698482,
+    "lon": 23.8734707,
+    "phone": null,
+    "website": null,
+    "opening_hours": "24/7",
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/7675832004",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Стрий",
+    "lat": 49.27055,
+    "lon": 23.8744042,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/7683112086",
+    "name": "Автоелектроніка Львів",
+    "address": "вулиця Володимира Навроцького, 69",
+    "settlement": "Львів",
+    "lat": 49.810069,
+    "lon": 24.0555997,
+    "phone": "+380 67 717 5491",
+    "website": null,
+    "opening_hours": "Mo-Fr 10:00-19:00",
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/7689192358",
+    "name": "Шиномонтаж, Аргон",
+    "address": "",
+    "settlement": "Стрий",
+    "lat": 49.2418474,
+    "lon": 23.8449838,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair",
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/7694417055",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Наварія",
+    "lat": 49.750393,
+    "lon": 23.9352339,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/7694417056",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Наварія",
+    "lat": 49.7503011,
+    "lon": 23.9353117,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/7704600038",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Бартатів",
+    "lat": 49.8086087,
+    "lon": 23.8366103,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/7704609685",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Бартатів",
+    "lat": 49.8086291,
+    "lon": 23.8367318,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/7705297647",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Бартатів",
+    "lat": 49.798243,
+    "lon": 23.7685289,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/7706111431",
+    "name": "Шини, піскоструменева майстерня",
+    "address": "",
+    "settlement": "Стрий",
+    "lat": 49.2639522,
+    "lon": 23.7992862,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/7706111434",
+    "name": "XXL мийка",
+    "address": "",
+    "settlement": "Стрий",
+    "lat": 49.2529579,
+    "lon": 23.822156,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/7706181071",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Комарно",
+    "lat": 49.6348901,
+    "lon": 23.6853218,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/7707190391",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Суховоля",
+    "lat": 49.8106476,
+    "lon": 23.8526501,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/7710083914",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8522299,
+    "lon": 23.9758352,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/7722378649",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Щирець",
+    "lat": 49.6577335,
+    "lon": 23.8735324,
+    "phone": null,
+    "website": null,
+    "opening_hours": "24/7",
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/7727581339",
+    "name": "Автосервіс",
+    "address": "",
+    "settlement": "Заріччя",
+    "lat": 49.5199013,
+    "lon": 22.8101063,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "oil_change",
+      "repair",
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/7771237297",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Кам'янопіль",
+    "lat": 49.8667247,
+    "lon": 24.1679451,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/7772264574",
+    "name": "Автосервіс АвтоШанс",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8557369,
+    "lon": 23.9843048,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/7782319451",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Добромиль",
+    "lat": 49.5688807,
+    "lon": 22.789861,
+    "phone": null,
+    "website": null,
+    "opening_hours": "24/7",
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/7792811571",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Бабичі",
+    "lat": 50.2018486,
+    "lon": 24.517673,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/7797694419",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8085515,
+    "lon": 24.0498179,
+    "phone": null,
+    "website": null,
+    "opening_hours": "Mo-Fr 09:00-20:00; Sa 09:00-18:00",
+    "types": [
+      "repair",
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/7797694420",
+    "name": "Шипшина",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8089548,
+    "lon": 24.0473396,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair",
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/7797748257",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Вільхівці",
+    "lat": 49.3602128,
+    "lon": 24.05581,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/7797748278",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Жирова",
+    "lat": 49.4119239,
+    "lon": 24.2668762,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/7805362381",
+    "name": "Шиномонтаж",
+    "address": "Львівська вулиця",
+    "settlement": "Миколаїв",
+    "lat": 49.5337858,
+    "lon": 23.9820492,
+    "phone": null,
+    "website": null,
+    "opening_hours": "24/7",
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/7805362382",
+    "name": "Curly WASH",
+    "address": "вулиця Болоня, 94",
+    "settlement": "Миколаїв",
+    "lat": 49.5240436,
+    "lon": 23.9670584,
+    "phone": null,
+    "website": null,
+    "opening_hours": "24/7",
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/7805372885",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Новий Розділ",
+    "lat": 49.4704545,
+    "lon": 24.1305444,
+    "phone": null,
+    "website": null,
+    "opening_hours": "24/7",
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/7821441901",
+    "name": "Автосервіс",
+    "address": "",
+    "settlement": "Перемишляни",
+    "lat": 49.6762202,
+    "lon": 24.5707083,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair",
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/7823920468",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Судова Вишня",
+    "lat": 49.788711,
+    "lon": 23.3676061,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/7823920469",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Судова Вишня",
+    "lat": 49.7885371,
+    "lon": 23.3675605,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/7851260468",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Дрогобич",
+    "lat": 49.3657328,
+    "lon": 23.5138482,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/7853190320",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Трускавець",
+    "lat": 49.2968209,
+    "lon": 23.5090626,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/7866175425",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Дрогобич",
+    "lat": 49.3574214,
+    "lon": 23.5412228,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/7866175426",
+    "name": "Капля",
+    "address": "",
+    "settlement": "Дрогобич",
+    "lat": 49.3574452,
+    "lon": 23.5414952,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/7876820579",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.878668,
+    "lon": 24.0620917,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/7876820580",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Дрогобич",
+    "lat": 49.3530114,
+    "lon": 23.5515386,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/7876820583",
+    "name": "LuxWash",
+    "address": "",
+    "settlement": "Яворів",
+    "lat": 49.9267905,
+    "lon": 23.362986,
+    "phone": null,
+    "website": null,
+    "opening_hours": "24/7",
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/7876925985",
+    "name": "LuxWash",
+    "address": "",
+    "settlement": "Гора",
+    "lat": 50.0603916,
+    "lon": 23.4280577,
+    "phone": null,
+    "website": null,
+    "opening_hours": "24/7",
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/7876925986",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Шабельня",
+    "lat": 50.2260379,
+    "lon": 23.6455285,
+    "phone": null,
+    "website": null,
+    "opening_hours": "24/7",
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/7879952447",
+    "name": "Lux Wash",
+    "address": "",
+    "settlement": "Сколе",
+    "lat": 49.0331821,
+    "lon": 23.5022518,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/7880362464",
+    "name": "Pit-stop",
+    "address": "",
+    "settlement": "Стрий",
+    "lat": 49.273814,
+    "lon": 23.8721803,
+    "phone": null,
+    "website": null,
+    "opening_hours": "24/7",
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/7944688330",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Тернава",
+    "lat": 49.5541282,
+    "lon": 22.8013361,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/7950647764",
+    "name": "Кастом Гараж",
+    "address": "",
+    "settlement": "Хишевичі",
+    "lat": 49.6788074,
+    "lon": 23.5746117,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/8127716121",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Ричагів",
+    "lat": 49.5542475,
+    "lon": 23.8580963,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/8155787674",
+    "name": "Robert Service",
+    "address": "",
+    "settlement": "Дрогобич",
+    "lat": 49.3529173,
+    "lon": 23.5519055,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/8167797802",
+    "name": "Шиномонтаж Нептун",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8514277,
+    "lon": 24.0227888,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair",
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/8175223729",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Славське",
+    "lat": 48.8527679,
+    "lon": 23.4523022,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/8221083320",
+    "name": "De Luxe",
+    "address": "",
+    "settlement": "Задністря",
+    "lat": 49.5095515,
+    "lon": 23.1747989,
+    "phone": null,
+    "website": null,
+    "opening_hours": "24/7",
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/8559264137",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.835548,
+    "lon": 23.9778221,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/8559264138",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8356328,
+    "lon": 23.9778073,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/8591979807",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8422717,
+    "lon": 24.0681821,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/8624682556",
+    "name": "У Романа",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8457811,
+    "lon": 23.9855482,
+    "phone": "+380 97 360 6590",
+    "website": null,
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/8624685982",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8458961,
+    "lon": 23.9860135,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/8703025917",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Новояворівськ",
+    "lat": 49.9240327,
+    "lon": 23.5661513,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/8773888820",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Івано-Франкове",
+    "lat": 49.910795,
+    "lon": 23.7397286,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/8826987997",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8399787,
+    "lon": 24.0033433,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/8826987998",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8399804,
+    "lon": 24.0032735,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/8848453367",
+    "name": "БамперОк",
+    "address": "вулиця Василя Єрошенка, 17",
+    "settlement": "Львів",
+    "lat": 49.8527192,
+    "lon": 24.0008589,
+    "phone": "+380 93 742 4343",
+    "website": "https://www.facebook.com/okbamperok/",
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/9169071807",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8373458,
+    "lon": 23.9613117,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/9178020656",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8406378,
+    "lon": 23.980794,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/9183511304",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8691719,
+    "lon": 24.0244717,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/9253283556",
+    "name": "Сто-п-шина шиномонтаж",
+    "address": "",
+    "settlement": "Брюховичі",
+    "lat": 49.8940281,
+    "lon": 23.9462423,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/9265239450",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8556685,
+    "lon": 24.0348191,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/9267197117",
+    "name": "Верум Сервіс VOLVO",
+    "address": "Галицька вулиця, 111",
+    "settlement": "Старий Яричів",
+    "lat": 49.9132015,
+    "lon": 24.2715604,
+    "phone": "+380 96 444 9702",
+    "website": null,
+    "opening_hours": "Mo-Sa 09:00-18:00",
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/9267205411",
+    "name": "Autopersona",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8312059,
+    "lon": 24.008247,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/9278719314",
+    "name": "Центр Шин",
+    "address": "",
+    "settlement": "Дрогобич",
+    "lat": 49.3667049,
+    "lon": 23.4927559,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/9422865657",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Трускавець",
+    "lat": 49.2892404,
+    "lon": 23.5056507,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/9422865659",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Стебник",
+    "lat": 49.308287,
+    "lon": 23.5086218,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/9438724985",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.799741,
+    "lon": 24.0263137,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/9438724986",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.7996458,
+    "lon": 24.0263137,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/9580428600",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Борове",
+    "lat": 50.2205977,
+    "lon": 23.5695446,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/9687879899",
+    "name": "LuxWash",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8596243,
+    "lon": 24.0642945,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/9711314677",
+    "name": "Шипшина",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8301843,
+    "lon": 23.9636969,
+    "phone": null,
+    "website": null,
+    "opening_hours": "Mo-Fr 09:00-18:00; Sa 10:00-15:00",
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/9762024544",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8318757,
+    "lon": 23.9847922,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/9769254841",
+    "name": "Status VIP Wash",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8085276,
+    "lon": 23.9761981,
+    "phone": null,
+    "website": null,
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/9777685266",
+    "name": "Шиномонтаж ТІР",
+    "address": "",
+    "settlement": "Дрогобич",
+    "lat": 49.3571766,
+    "lon": 23.5371409,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/9788567117",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Борислав",
+    "lat": 49.2891454,
+    "lon": 23.4102332,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/9801080132",
+    "name": "Ремонт дизельних форсунок та насосів",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.7864608,
+    "lon": 24.0160623,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/9801175637",
+    "name": "Турбіна Львів",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8094153,
+    "lon": 23.9736181,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/9810941017",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Борислав",
+    "lat": 49.2882309,
+    "lon": 23.4420297,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/9825656487",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8120904,
+    "lon": 23.9795738,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/9831279807",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8231639,
+    "lon": 23.95704,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/9831727491",
+    "name": "вулкан",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8153731,
+    "lon": 23.961317,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/9872281517",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8679928,
+    "lon": 23.953767,
+    "phone": null,
+    "website": null,
+    "opening_hours": "24/7",
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/9872281819",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8696286,
+    "lon": 23.9459577,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/9872281917",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8677447,
+    "lon": 23.9527687,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/9931695308",
+    "name": "СТО Ауді",
+    "address": "",
+    "settlement": "Дрогобич",
+    "lat": 49.3616231,
+    "lon": 23.541094,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/9931778700",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Добряни",
+    "lat": 49.2799042,
+    "lon": 23.8766191,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/9931801401",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Добряни",
+    "lat": 49.2834636,
+    "lon": 23.8785048,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/9933064826",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Броди",
+    "lat": 50.0707771,
+    "lon": 25.1554003,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/9954213990",
+    "name": "ЛЮКС Wash",
+    "address": "",
+    "settlement": "Жидачів",
+    "lat": 49.3814149,
+    "lon": 24.1563628,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash",
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/9954245639",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Жидачів",
+    "lat": 49.3788041,
+    "lon": 24.1402598,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/9959331751",
+    "name": "Renault",
+    "address": "",
+    "settlement": "Дрогобич",
+    "lat": 49.3373196,
+    "lon": 23.511243,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/9966367012",
+    "name": "Шиномонтаж, комп'ютерне балансування",
+    "address": "",
+    "settlement": "Хирів",
+    "lat": 49.5322652,
+    "lon": 22.8480045,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/9973383281",
+    "name": "Техогляд та сертифікація",
+    "address": "Луганська вулиця, 3",
+    "settlement": "Львів",
+    "lat": 49.8068378,
+    "lon": 24.0547425,
+    "phone": "+380 97 070 0407",
+    "website": "https://otk.in.ua/",
+    "opening_hours": "Mo-Fr 09:00-18:00; Sa 09:00-15:00",
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/9973383292",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8066855,
+    "lon": 24.0592915,
+    "phone": null,
+    "website": null,
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa 10:00-17:00",
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/10008850711",
+    "name": "Ремонт автоматичних трансмісій",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.81268,
+    "lon": 24.0697419,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/10119303688",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Прибужани",
+    "lat": 50.1310236,
+    "lon": 24.363685,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/10119303690",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Прибужани",
+    "lat": 50.1313005,
+    "lon": 24.3634914,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/10121930064",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Прибужани",
+    "lat": 50.1283543,
+    "lon": 24.3484174,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/10121930065",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Сапіжанка",
+    "lat": 50.0950457,
+    "lon": 24.3391621,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/10121930069",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Руда-Сілецька",
+    "lat": 50.1572998,
+    "lon": 24.4202652,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/10241728208",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8061867,
+    "lon": 23.9805565,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "oil_change",
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/10251597223",
+    "name": "Вітас",
+    "address": "Київська вулиця, 18-А",
+    "settlement": "Малехів",
+    "lat": 49.884956,
+    "lon": 24.0807749,
+    "phone": null,
+    "website": "https://vitas.lviv.ua/",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/10298095139",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8071386,
+    "lon": 24.0455969,
+    "phone": "+380633674602",
+    "website": null,
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa 09:00-18:00",
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/10302210367",
+    "name": "Автосервіс",
+    "address": "вулиця Незалежності, 104-А",
+    "settlement": "Підкамінь",
+    "lat": 49.9403469,
+    "lon": 25.3108494,
+    "phone": "+380969565781",
+    "website": null,
+    "opening_hours": "Mo-Sa 09:00-18:00",
+    "types": [
+      "diagnostics",
+      "oil_change",
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/10565129134",
+    "name": "VianAuto",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8700392,
+    "lon": 24.0092527,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/10655477307",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Дрогобич",
+    "lat": 49.3412224,
+    "lon": 23.5096827,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/10655477308",
+    "name": "Автосвіт",
+    "address": "",
+    "settlement": "Дрогобич",
+    "lat": 49.3411323,
+    "lon": 23.5098002,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/10776319361",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Зубра",
+    "lat": 49.7831241,
+    "lon": 24.0517209,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/10860667264",
+    "name": "СТО Б&Л",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.7912628,
+    "lon": 24.072721,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/10860685157",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.7916449,
+    "lon": 24.0725614,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "electrical",
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/10875306143",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.826293,
+    "lon": 23.9910445,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/10875306144",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8262198,
+    "lon": 23.9911657,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/11012544038",
+    "name": "AgregatService",
+    "address": "вулиця Богдана Хмельницького",
+    "settlement": "Львів",
+    "lat": 49.8624753,
+    "lon": 24.0520339,
+    "phone": "380974443133",
+    "website": "https://sites.google.com/view/agregat-service",
+    "opening_hours": "Mo-Sa 08:00-18:00",
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/11053622251",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Славське",
+    "lat": 48.8482955,
+    "lon": 23.4480844,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/11053622252",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Славське",
+    "lat": 48.8483855,
+    "lon": 23.448,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/11057439513",
+    "name": "ЛюксВош",
+    "address": "",
+    "settlement": "Прибужани",
+    "lat": 50.1208928,
+    "lon": 24.3478274,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/11117582724",
+    "name": "Lux Wash",
+    "address": "",
+    "settlement": "Східниця",
+    "lat": 49.2293381,
+    "lon": 23.3335629,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/11145621812",
+    "name": "TND GROUP",
+    "address": "",
+    "settlement": "Малехів",
+    "lat": 49.8989824,
+    "lon": 24.0494948,
+    "phone": null,
+    "website": null,
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/11145628311",
+    "name": "TND GROUP",
+    "address": "Жовківська, 53",
+    "settlement": "Великі Грибовичи",
+    "lat": 49.8990839,
+    "lon": 24.0492536,
+    "phone": "0800300528",
+    "website": null,
+    "opening_hours": "Mo-Fr 08:00-18:00",
+    "types": [
+      "brakes",
+      "diagnostics",
+      "electrical",
+      "oil_change",
+      "repair",
+      "transmission"
+    ]
+  },
+  {
+    "osm_id": "node/11196361670",
+    "name": "Lux Wash",
+    "address": "",
+    "settlement": "Тростянець",
+    "lat": 49.5534174,
+    "lon": 23.987907,
+    "phone": null,
+    "website": null,
+    "opening_hours": "24/7",
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/11217899355",
+    "name": "Start Motors",
+    "address": "Личаківська вулиця",
+    "settlement": "Львів",
+    "lat": 49.8405925,
+    "lon": 24.0419802,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "electrical",
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/11269028783",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8078943,
+    "lon": 24.0622793,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/11342968970",
+    "name": "СвятАвто",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8122732,
+    "lon": 24.0319851,
+    "phone": "+380970037377",
+    "website": "http://sviatavto.lviv.ua",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/11385870384",
+    "name": "Автомийка самообслуговування",
+    "address": "",
+    "settlement": "Солонка",
+    "lat": 49.7619351,
+    "lon": 24.0150216,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/11385870385",
+    "name": "Автомийка самообслуговування",
+    "address": "",
+    "settlement": "Сокільники",
+    "lat": 49.7870477,
+    "lon": 23.9790578,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/11459458222",
+    "name": "Vian auto",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.7827771,
+    "lon": 24.075138,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/11497059583",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Дрогобич",
+    "lat": 49.3450586,
+    "lon": 23.4921024,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/11508541737",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Купче",
+    "lat": 49.9768453,
+    "lon": 24.5668298,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/11509789530",
+    "name": "СТО Шарк",
+    "address": "вулиця Тараса Шевченка, 45",
+    "settlement": "Самбір",
+    "lat": 49.512537,
+    "lon": 23.1830674,
+    "phone": "+380 93 275 0976",
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/11632162310",
+    "name": "Автомийка Lux Wash",
+    "address": "",
+    "settlement": "Меденичі",
+    "lat": 49.4257727,
+    "lon": 23.7384376,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/11632162311",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Меденичі",
+    "lat": 49.4251826,
+    "lon": 23.7323254,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/11730002506",
+    "name": "A&P Centr",
+    "address": "Луганська вулиця, Львів, 4",
+    "settlement": "Львів",
+    "lat": 49.8089321,
+    "lon": 24.0578721,
+    "phone": "093 416 8323",
+    "website": null,
+    "opening_hours": "Mo-Sa 08:00-20:00",
+    "types": [
+      "air_conditioning",
+      "diagnostics",
+      "repair",
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/11780529536",
+    "name": "LuxWash",
+    "address": "Зелена вулиця, 147",
+    "settlement": "Львів",
+    "lat": 49.813761,
+    "lon": 24.0618212,
+    "phone": null,
+    "website": null,
+    "opening_hours": "24/7",
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/11815272956",
+    "name": "Коресто",
+    "address": "",
+    "settlement": "Прибужани",
+    "lat": 50.1206951,
+    "lon": 24.3477147,
+    "phone": null,
+    "website": null,
+    "opening_hours": "Mo-Fr 07:30-22:00; Sa,Su 10:00-23:00",
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/11942746885",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Дрогобич",
+    "lat": 49.3786136,
+    "lon": 23.5251945,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/12006097569",
+    "name": "СТО",
+    "address": "вулиця Богдана Хмельницького",
+    "settlement": "Радехів",
+    "lat": 50.2778187,
+    "lon": 24.6429918,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/12078877139",
+    "name": "Maestro studio - витягування вм’ятин, полірування)",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8627395,
+    "lon": 23.9954013,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/12081413063",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Дрогобич",
+    "lat": 49.3660658,
+    "lon": 23.481422,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/12135723308",
+    "name": "СТО, Автомагазин, Шиномонтаж",
+    "address": "",
+    "settlement": "Куровичі",
+    "lat": 49.7748477,
+    "lon": 24.4171156,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/12178896552",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Золочів",
+    "lat": 49.8000083,
+    "lon": 24.9041132,
+    "phone": "+380 97 316 8274",
+    "website": null,
+    "opening_hours": "Mo-Sa 09:00-18:00",
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/12178896553",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Золочів",
+    "lat": 49.7997273,
+    "lon": 24.9041009,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/12227304347",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Шептицький",
+    "lat": 50.4030864,
+    "lon": 24.2506349,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/12236502183",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Дрогобич",
+    "lat": 49.3524573,
+    "lon": 23.5452937,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/12243860981",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Дрогобич",
+    "lat": 49.3502169,
+    "lon": 23.4769259,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/12243899434",
+    "name": "АвтоAngar",
+    "address": "",
+    "settlement": "Дрогобич",
+    "lat": 49.3556823,
+    "lon": 23.5215922,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/12248942888",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Дрогобич",
+    "lat": 49.3402635,
+    "lon": 23.4942074,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/12248947576",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Дрогобич",
+    "lat": 49.3486175,
+    "lon": 23.490406,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/12248951392",
+    "name": "Pit Stop",
+    "address": "",
+    "settlement": "Дрогобич",
+    "lat": 49.3570721,
+    "lon": 23.5422537,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/12248978624",
+    "name": "Studio SG",
+    "address": "",
+    "settlement": "Дрогобич",
+    "lat": 49.3402531,
+    "lon": 23.5076017,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/12343126993",
+    "name": "Bruhsell Шиномонтаж",
+    "address": "",
+    "settlement": "Брюховичі",
+    "lat": 49.8869102,
+    "lon": 23.9518531,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair",
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/12351246978",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Белз",
+    "lat": 50.3771876,
+    "lon": 23.9884154,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/12619129477",
+    "name": "Дзьоб і крила",
+    "address": "",
+    "settlement": "Меденичі",
+    "lat": 49.4291222,
+    "lon": 23.7593043,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/12645580413",
+    "name": "IZI carwash",
+    "address": "Залізнична вулиця, 7",
+    "settlement": "Львів",
+    "lat": 49.8484584,
+    "lon": 23.9953964,
+    "phone": null,
+    "website": null,
+    "opening_hours": "24/7",
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/12880295230",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Яворів",
+    "lat": 49.9577,
+    "lon": 23.4114918,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/12914326616",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Дрогобич",
+    "lat": 49.3561346,
+    "lon": 23.5234837,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/12967002777",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Градівка",
+    "lat": 49.6912866,
+    "lon": 23.554549,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/12979792301",
+    "name": "Easy Clean",
+    "address": "Промислова вулиця, 25",
+    "settlement": "Львів",
+    "lat": 49.8572383,
+    "lon": 24.0416715,
+    "phone": "099 650 3651",
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/12979796301",
+    "name": "Геометрія коліс (розвал / сходження)",
+    "address": "Промислова вулиця, 25",
+    "settlement": "Львів",
+    "lat": 49.8573328,
+    "lon": 24.0416226,
+    "phone": "0974302146",
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/12979990802",
+    "name": "Шиномонтаж",
+    "address": "Промислова вулиця, 25",
+    "settlement": "Львів",
+    "lat": 49.8572054,
+    "lon": 24.0419572,
+    "phone": "067 687 9225",
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/13009724032",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Дрогобич",
+    "lat": 49.3540379,
+    "lon": 23.547381,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/13062109149",
+    "name": "LuxWash",
+    "address": "Міжгірська вулиця",
+    "settlement": "Перемишляни",
+    "lat": 49.6724085,
+    "lon": 24.56608,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/13078172804",
+    "name": "Clean Shark",
+    "address": "вулиця Вʼячеслава Липинського, 36",
+    "settlement": "Львів",
+    "lat": 49.8622512,
+    "lon": 24.0304184,
+    "phone": null,
+    "website": null,
+    "opening_hours": "Mo-Sa 09:00-21:00",
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/13078172805",
+    "name": "Шиномонтаж",
+    "address": "вулиця Вʼячеслава Липинського, 36",
+    "settlement": "Львів",
+    "lat": 49.8622896,
+    "lon": 24.0305496,
+    "phone": "+380 98 632 2757, +380 93 754 4300",
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/13086708606",
+    "name": "Автомийка",
+    "address": "Львівська вулиця, 35",
+    "settlement": "Миколаїв",
+    "lat": 49.5330565,
+    "lon": 23.9806698,
+    "phone": null,
+    "website": null,
+    "opening_hours": "24/7",
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/13157531401",
+    "name": "ПрофіЦентр",
+    "address": "",
+    "settlement": "Зимна Вода",
+    "lat": 49.8165848,
+    "lon": 23.8848471,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/13204808056",
+    "name": "Тенти TIR",
+    "address": "",
+    "settlement": "Зимна Вода",
+    "lat": 49.8356972,
+    "lon": 23.8753368,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/13273772501",
+    "name": "Service Truck - Дизель серфіс",
+    "address": "Київська вулиця, 1",
+    "settlement": "Сороки-Львівські",
+    "lat": 49.8960177,
+    "lon": 24.1411494,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/13335787143",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8860279,
+    "lon": 24.0306899,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/13567443990",
+    "name": "LuxWash",
+    "address": "Вулиця Героїв України, 40",
+    "settlement": "Шегині",
+    "lat": 49.8004047,
+    "lon": 22.9874379,
+    "phone": "+380 63 425 0183",
+    "website": null,
+    "opening_hours": "24/7",
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/13567514213",
+    "name": "CTO/ LuxWash",
+    "address": "",
+    "settlement": "Шегині",
+    "lat": 49.8001913,
+    "lon": 22.9778288,
+    "phone": "+380 96 951 2576",
+    "website": null,
+    "opening_hours": "Mo-Su 08:00-20:00",
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/13567514214",
+    "name": "CTO, шиномонтаж",
+    "address": "",
+    "settlement": "Шегині",
+    "lat": 49.8001886,
+    "lon": 22.9774974,
+    "phone": null,
+    "website": null,
+    "opening_hours": "Mo-Sa 09:00-20:00",
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/13667219944",
+    "name": "СТО \"Tech Drive\"",
+    "address": "Уманська вулиця, 22",
+    "settlement": "Львів",
+    "lat": 49.8676264,
+    "lon": 24.0273192,
+    "phone": "+_380 97 077 2525",
+    "website": "https://www.instagram.com/techdrive___",
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/13720597960",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Миколаїв",
+    "lat": 49.5317871,
+    "lon": 23.9812648,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "node/13849955548",
+    "name": "LuxWash",
+    "address": "",
+    "settlement": "Стрий",
+    "lat": 49.2615294,
+    "lon": 23.8680806,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/14000495777",
+    "name": "Автомийка",
+    "address": "Торфʼяна вулиця, 10",
+    "settlement": "Львів",
+    "lat": 49.8620311,
+    "lon": 24.0230764,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "node/14088082801",
+    "name": "Car Servise СТО",
+    "address": "вулиця Зубрицьких, 28",
+    "settlement": "Солонка",
+    "lat": 49.7461424,
+    "lon": 24.0134697,
+    "phone": "0668683584",
+    "website": "http://carservis-solonka.com.ua",
+    "opening_hours": "Mo-Fr 09:00-18:00; Sa 09:00-15:00; Su 09:00-18:00",
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/14247834229",
+    "name": "Ap-Car",
+    "address": "",
+    "settlement": "Дрогобич",
+    "lat": 49.340293,
+    "lon": 23.5080504,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "node/14329268469",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8693068,
+    "lon": 24.0256096,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "relation/18332552",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.7988317,
+    "lon": 24.072209,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "relation/18480443",
+    "name": "Горислав Авто",
+    "address": "Пасічна вулиця, 125-Г",
+    "settlement": "Львів",
+    "lat": 49.8064011,
+    "lon": 24.0747656,
+    "phone": "+380677920252",
+    "website": "https://gorislav.com/",
+    "opening_hours": "Mo-Fr 09:00-18:00; Sa 10:00-17:00",
+    "types": [
+      "air_conditioning",
+      "body_repair",
+      "brakes",
+      "diagnostics",
+      "electrical",
+      "glass",
+      "oil_change",
+      "repair",
+      "transmission",
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "way/151664919",
+    "name": "Сихівський міст - автомийка",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8089907,
+    "lon": 24.0476404,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/151664926",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8090875,
+    "lon": 24.0473246,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/151664991",
+    "name": "Клімат Комфорт, заправка автокондиціонера",
+    "address": "проспект Червоної Калини, 15",
+    "settlement": "Львів",
+    "lat": 49.8068949,
+    "lon": 24.0474798,
+    "phone": "+380 67 925 1933",
+    "website": "https://auto-climat.business.site/",
+    "opening_hours": null,
+    "types": [
+      "air_conditioning",
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/152207075",
+    "name": "Фенікс 555",
+    "address": "проспект Святого Івана Павла II, 23",
+    "settlement": "Львів",
+    "lat": 49.8018314,
+    "lon": 24.0248595,
+    "phone": "+380 96 609 9407",
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/153374273",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Стебник",
+    "lat": 49.294054,
+    "lon": 23.5563363,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/153401466",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Дрогобич",
+    "lat": 49.3468296,
+    "lon": 23.5059113,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/153450977",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Дрогобич",
+    "lat": 49.3524625,
+    "lon": 23.5452941,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/153474617",
+    "name": "СТО",
+    "address": "вулиця Горішня Брама, 189",
+    "settlement": "Дрогобич",
+    "lat": 49.3465955,
+    "lon": 23.4750242,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/155515079",
+    "name": "Мийка",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8136449,
+    "lon": 24.0773233,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/156068686",
+    "name": "Автосервіс",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8162639,
+    "lon": 24.0630112,
+    "phone": null,
+    "website": null,
+    "opening_hours": "Mo-Fr 08:00-20:00; Sa 09:00-18:00; Su 09:00-15:00",
+    "types": [
+      "repair",
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "way/156336622",
+    "name": "Сервіс Peugeout-Citroen",
+    "address": "Хлібна вулиця, 4",
+    "settlement": "Львів",
+    "lat": 49.8125822,
+    "lon": 24.0699064,
+    "phone": "+380 322 21 6915",
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/160333686",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8407074,
+    "lon": 23.9640778,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/163843567",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Сокільники",
+    "lat": 49.7820241,
+    "lon": 23.9620922,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/164480928",
+    "name": "Bosch Service",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8513511,
+    "lon": 24.0486715,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/167231685",
+    "name": "Автосервіс",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8103057,
+    "lon": 24.0801635,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair",
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "way/167407006",
+    "name": "Гермес",
+    "address": "Пасічна вулиця, 141",
+    "settlement": "Львів",
+    "lat": 49.8051002,
+    "lon": 24.0687227,
+    "phone": "+380 96 028 6558",
+    "website": "https://germesavto.com.ua/",
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa 09:00-15:00",
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/168969278",
+    "name": "Автосервіс",
+    "address": "",
+    "settlement": "Великий Любінь",
+    "lat": 49.7182022,
+    "lon": 23.7347637,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair",
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "way/172123179",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Сокільники",
+    "lat": 49.7777447,
+    "lon": 24.0119251,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/172851357",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.7999039,
+    "lon": 24.0051555,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/176768084",
+    "name": "СТО",
+    "address": "Клепарівська вулиця, 15",
+    "settlement": "Львів",
+    "lat": 49.846649,
+    "lon": 24.0156098,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/176873904",
+    "name": "Шипшина",
+    "address": "Пасічна вулиця, 153",
+    "settlement": "Львів",
+    "lat": 49.8067125,
+    "lon": 24.0665475,
+    "phone": null,
+    "website": "https://shyp-shyna.com.ua/",
+    "opening_hours": "Mo-Fr 09:00-18:00; Sa 10:00-15:00",
+    "types": [
+      "repair",
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "way/177959480",
+    "name": "Автомийка",
+    "address": "Городоцька вулиця, 116г",
+    "settlement": "Львів",
+    "lat": 49.835802,
+    "lon": 23.9936022,
+    "phone": null,
+    "website": null,
+    "opening_hours": "24/7",
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/180802071",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.7966727,
+    "lon": 24.0161732,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/180965588",
+    "name": "Шиномонтаж",
+    "address": "вулиця Джорджа Вашингтона",
+    "settlement": "Львів",
+    "lat": 49.8162948,
+    "lon": 24.0636474,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair",
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "way/187155282",
+    "name": "Шипшина",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8166267,
+    "lon": 23.9254525,
+    "phone": null,
+    "website": null,
+    "opening_hours": "Mo-Fr 09:00-18:00; Sa 10:00-15:00; Su off",
+    "types": [
+      "repair",
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "way/187432584",
+    "name": "\"Христина\" (BMW)",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8255635,
+    "lon": 23.9377871,
+    "phone": null,
+    "website": null,
+    "opening_hours": "Mo-Fr 09:00-18:00; Sa 09:00-15:00",
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/187636945",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8285553,
+    "lon": 23.9517393,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/187676303",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8066914,
+    "lon": 24.0746668,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/198639161",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.814986,
+    "lon": 24.0225526,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/216131056",
+    "name": "Шиномонтаж, відкатування дисків",
+    "address": "",
+    "settlement": "Городок",
+    "lat": 49.7857837,
+    "lon": 23.689104,
+    "phone": "+380 97 563 9271",
+    "website": null,
+    "opening_hours": "Mo-Fr 09:00-13:00,14:00-18:00; Sa 09:00-15:00",
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "way/221028636",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.7997315,
+    "lon": 24.0391756,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/230543827",
+    "name": "Автомайстерня",
+    "address": "",
+    "settlement": "Суховоля",
+    "lat": 49.8288789,
+    "lon": 23.8346981,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/233480808",
+    "name": "Транс-Сервіс-1",
+    "address": "",
+    "settlement": "Басівка",
+    "lat": 49.7909424,
+    "lon": 23.9324493,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/235154376",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8746943,
+    "lon": 23.9379458,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/241709707",
+    "name": "Любе",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8100635,
+    "lon": 23.9952267,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/241794678",
+    "name": "Шиномонтаж",
+    "address": "Хімічна вулиця, 20-А",
+    "settlement": "Львів",
+    "lat": 49.8544301,
+    "lon": 24.0244595,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/241872331",
+    "name": "APS - Діагностика ходової на стенді",
+    "address": "вулиця Під Голоском, 6",
+    "settlement": "Львів",
+    "lat": 49.8696614,
+    "lon": 24.0115365,
+    "phone": "068 988 7211",
+    "website": "https://www.instagram.com/aps.lviv/",
+    "opening_hours": "Mo-Sa 09:00-18:00",
+    "types": [
+      "diagnostics",
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/242905302",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8236567,
+    "lon": 23.9288953,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "way/242906209",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8659425,
+    "lon": 24.0445465,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/244075666",
+    "name": "Ірен Автоцентр",
+    "address": "вулиця Володимира Янева, 1-А",
+    "settlement": "Львів",
+    "lat": 49.8094299,
+    "lon": 24.011481,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/255112431",
+    "name": "СТО \"Гараж 23\"",
+    "address": "Бойківська вулиця, 5",
+    "settlement": "Львів",
+    "lat": 49.8220392,
+    "lon": 24.012703,
+    "phone": null,
+    "website": null,
+    "opening_hours": "Mo-Fr 10:00-18:00",
+    "types": [
+      "body_repair",
+      "glass",
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/260267744",
+    "name": "СТО \"Гетьман\"",
+    "address": "Березова вулиця, 16",
+    "settlement": "Броди",
+    "lat": 50.0677808,
+    "lon": 25.1643796,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/277294624",
+    "name": "Шипшина",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8635046,
+    "lon": 24.0174002,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/282646837",
+    "name": "СТО Рік-Авто",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.809596,
+    "lon": 23.973616,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/289466296",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8358216,
+    "lon": 24.0802143,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/295803360",
+    "name": "Автосервіс",
+    "address": "",
+    "settlement": "Золочів",
+    "lat": 49.7915105,
+    "lon": 24.8915728,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/303444887",
+    "name": "Автомийка",
+    "address": "Городоцька вулиця, 158",
+    "settlement": "Львів",
+    "lat": 49.8322371,
+    "lon": 23.9758359,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/316242992",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Новояворівськ",
+    "lat": 49.9355817,
+    "lon": 23.5605968,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/325750099",
+    "name": "СТО",
+    "address": "Львівська вулиця",
+    "settlement": "Великі Мости",
+    "lat": 50.2324523,
+    "lon": 24.1338795,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/325750465",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Великі Мости",
+    "lat": 50.2323555,
+    "lon": 24.1338237,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/325753958",
+    "name": "СТО",
+    "address": "Львівська вулиця",
+    "settlement": "Великі Мости",
+    "lat": 50.2389613,
+    "lon": 24.1379571,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/326195109",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.7983179,
+    "lon": 24.0158367,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/326196601",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.79706,
+    "lon": 24.0138949,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/334028641",
+    "name": "Шино монтаж",
+    "address": "вулиця Івана Франка, 12",
+    "settlement": "Вінники",
+    "lat": 49.813831,
+    "lon": 24.1401717,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "way/335561528",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Новий Розділ",
+    "lat": 49.4725378,
+    "lon": 24.1248001,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/335817912",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Радехів",
+    "lat": 50.2824748,
+    "lon": 24.6401247,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/336378019",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Трускавець",
+    "lat": 49.282736,
+    "lon": 23.5271403,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/341777280",
+    "name": "/не працює/",
+    "address": "",
+    "settlement": "Дрогобич",
+    "lat": 49.3528763,
+    "lon": 23.5477715,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/343771561",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Рудне",
+    "lat": 49.8241203,
+    "lon": 23.9118543,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/343775529",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.858583,
+    "lon": 24.044678,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/360791075",
+    "name": "Чекан",
+    "address": "",
+    "settlement": "Грабовець",
+    "lat": 49.2487341,
+    "lon": 23.8143498,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/362269617",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8064617,
+    "lon": 24.0677496,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/362586837",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Рудки",
+    "lat": 49.6591585,
+    "lon": 23.4948916,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/362661238",
+    "name": "ТХТ, автосервіс",
+    "address": "Проста вулиця, 1",
+    "settlement": "Вінники",
+    "lat": 49.8260959,
+    "lon": 24.1540327,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "air_conditioning",
+      "diagnostics",
+      "oil_change",
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/363643737",
+    "name": "СТО Hydroxy",
+    "address": "вул. Тракт Глинянський, 29",
+    "settlement": "Підбірці",
+    "lat": 49.8408247,
+    "lon": 24.1670947,
+    "phone": "+38 067 883 90 28",
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/363739905",
+    "name": "Спа Авто",
+    "address": "Дністерська вулиця, 16-Б",
+    "settlement": "Львів",
+    "lat": 49.8175672,
+    "lon": 24.050478,
+    "phone": null,
+    "website": null,
+    "opening_hours": "08:00-24:00",
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/366931013",
+    "name": "Престиж",
+    "address": "проспект Червоної Калини, 35-А",
+    "settlement": "Львів",
+    "lat": 49.8005717,
+    "lon": 24.0477416,
+    "phone": "+380 67 801 6574",
+    "website": null,
+    "opening_hours": "07:00-01:30",
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/366931014",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8011034,
+    "lon": 24.0439223,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/371143939",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Сколе",
+    "lat": 49.0347767,
+    "lon": 23.5032339,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/372453221",
+    "name": "СТО",
+    "address": "вулиця Василя Стуса, 2-А",
+    "settlement": "Солонка",
+    "lat": 49.7590054,
+    "lon": 24.013795,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/373249905",
+    "name": "СТО",
+    "address": "вулиця Сяйво",
+    "settlement": "Львів",
+    "lat": 49.8360835,
+    "lon": 23.9765541,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/375662904",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Рата",
+    "lat": 50.2627963,
+    "lon": 23.6010886,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/375806020",
+    "name": "Форвард",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.817455,
+    "lon": 24.0505315,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/376584285",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Дрогобич",
+    "lat": 49.3486109,
+    "lon": 23.5026969,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/379720212",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.822072,
+    "lon": 23.917933,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/406164961",
+    "name": "GreenCenter",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8169527,
+    "lon": 24.0604662,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair",
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "way/411264592",
+    "name": "Шипшина",
+    "address": "Стрийська вулиця, 100",
+    "settlement": "Львів",
+    "lat": 49.8113426,
+    "lon": 24.0189658,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/411264593",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8113964,
+    "lon": 24.0191772,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/422104513",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Лужки",
+    "lat": 50.223344,
+    "lon": 23.6521304,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/440323760",
+    "name": "СТО",
+    "address": "вулиця Віктора Курмановича",
+    "settlement": "Львів",
+    "lat": 49.8355208,
+    "lon": 23.9523982,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/444403515",
+    "name": "Шиномонтаж",
+    "address": "Стрийська вулиця",
+    "settlement": "Львів",
+    "lat": 49.794315,
+    "lon": 24.0167031,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/444600252",
+    "name": "Автомийка",
+    "address": "Конюшківська вулиця, 54",
+    "settlement": "Броди",
+    "lat": 50.0863791,
+    "lon": 25.1340581,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/446524448",
+    "name": "Автосервіс",
+    "address": "",
+    "settlement": "Броди",
+    "lat": 50.0917952,
+    "lon": 25.1465672,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash",
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "way/457733911",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8130384,
+    "lon": 23.9863833,
+    "phone": "+380 50 579 0269",
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/457936996",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.7870337,
+    "lon": 24.0177715,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/464267710",
+    "name": "Автомийка Шиномонтаж",
+    "address": "Замарстинівська вулиця, 176-А",
+    "settlement": "Львів",
+    "lat": 49.8714237,
+    "lon": 24.0192947,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/474019082",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Зимна Вода",
+    "lat": 49.8312923,
+    "lon": 23.8790774,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/474146182",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.7973738,
+    "lon": 24.0829698,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/480281641",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Зимна Вода",
+    "lat": 49.8133998,
+    "lon": 23.8687203,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/487067200",
+    "name": "Автомийка-самообслуговування SAMWASH",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8368631,
+    "lon": 23.9667439,
+    "phone": null,
+    "website": null,
+    "opening_hours": "24/7",
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/492364422",
+    "name": "Сто Білогорща",
+    "address": "вулиця Христини Сушко-Скачківської, 20",
+    "settlement": "Львів",
+    "lat": 49.8488691,
+    "lon": 23.9305401,
+    "phone": null,
+    "website": null,
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/499365539",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8364483,
+    "lon": 24.0717009,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/500351344",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.7997598,
+    "lon": 24.0652126,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/501703272",
+    "name": "Шиномонтаж",
+    "address": "Дрогобицька вулиця, 56",
+    "settlement": "Стрий",
+    "lat": 49.2544471,
+    "lon": 23.8266118,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "way/503189643",
+    "name": "Файна Мийка",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8019648,
+    "lon": 23.9988479,
+    "phone": null,
+    "website": null,
+    "opening_hours": "24/7",
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/503260673",
+    "name": "Центрум",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8016697,
+    "lon": 24.0433025,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/513999835",
+    "name": "Lux Wash",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.799911,
+    "lon": 24.0403139,
+    "phone": null,
+    "website": null,
+    "opening_hours": "24/7",
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/514008649",
+    "name": "Шина Плюс",
+    "address": "вулиця Авраама Лінкольна, 7",
+    "settlement": "Львів",
+    "lat": 49.8656804,
+    "lon": 24.0311206,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "way/518788953",
+    "name": "СТО Шиномонтаж",
+    "address": "",
+    "settlement": "Старий Самбір",
+    "lat": 49.4431814,
+    "lon": 23.0114212,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/531124766",
+    "name": "Мийка",
+    "address": "",
+    "settlement": "Новояворівськ",
+    "lat": 49.925536,
+    "lon": 23.5741952,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/531957790",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8583052,
+    "lon": 24.0433251,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/533166728",
+    "name": "Сихівський міст - шиномонтаж",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8091428,
+    "lon": 24.0474697,
+    "phone": null,
+    "website": null,
+    "opening_hours": "24/7",
+    "types": [
+      "repair",
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "way/540264861",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8647451,
+    "lon": 24.0427566,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/548992086",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Рудне",
+    "lat": 49.8401646,
+    "lon": 23.8974387,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/559126386",
+    "name": "Автомийка",
+    "address": "вулиця Вʼячеслава Чорновола, 154-А",
+    "settlement": "Самбір",
+    "lat": 49.5326536,
+    "lon": 23.2422051,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/562100482",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8079172,
+    "lon": 24.0607409,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/562100485",
+    "name": "Шиномонтаж",
+    "address": "Зелена вулиця, 214-А",
+    "settlement": "Львів",
+    "lat": 49.8079391,
+    "lon": 24.0609988,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/564385292",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Лисиничи",
+    "lat": 49.843268,
+    "lon": 24.1194134,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/566414607",
+    "name": "Мийка",
+    "address": "",
+    "settlement": "Новояворівськ",
+    "lat": 49.9418675,
+    "lon": 23.5511242,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/575515498",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Броди",
+    "lat": 50.0751649,
+    "lon": 25.1399651,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/589521425",
+    "name": "Автомийка робота",
+    "address": "8-й Скнилівський провулок",
+    "settlement": "Львів",
+    "lat": 49.8115569,
+    "lon": 23.9767873,
+    "phone": null,
+    "website": null,
+    "opening_hours": "24/7",
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/591152340",
+    "name": "СТО",
+    "address": "Соняшникова вулиця, 26-А",
+    "settlement": "Львів",
+    "lat": 49.7949849,
+    "lon": 24.0705754,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair",
+      "transmission"
+    ]
+  },
+  {
+    "osm_id": "way/593021543",
+    "name": "CleanLookLviv",
+    "address": "вулиця Глинянський Тракт, 40-Б",
+    "settlement": "Львів",
+    "lat": 49.8380061,
+    "lon": 24.0799374,
+    "phone": null,
+    "website": null,
+    "opening_hours": "Mo-Su 09:00-22:00",
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/610872797",
+    "name": "Автосервіс АвтоШанс",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8562691,
+    "lon": 23.9841487,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair",
+      "transmission"
+    ]
+  },
+  {
+    "osm_id": "way/610872798",
+    "name": "Автосервіс АвтоШанс",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8557915,
+    "lon": 23.9842116,
+    "phone": null,
+    "website": "https://www.avtoshans.com.ua/",
+    "opening_hours": null,
+    "types": [
+      "oil_change",
+      "repair",
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "way/610872800",
+    "name": "Автосервіс АвтоШанс",
+    "address": "вулиця Тараса Шевченка, 184-В",
+    "settlement": "Львів",
+    "lat": 49.8553341,
+    "lon": 23.9843234,
+    "phone": "+380 67 865 6511",
+    "website": "https://www.avtoshans.com.ua/",
+    "opening_hours": "Mo-Fr 09:00-20:00",
+    "types": [
+      "oil_change",
+      "repair",
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "way/615530248",
+    "name": "СТО",
+    "address": "Привокзальна вулиця",
+    "settlement": "Броди",
+    "lat": 50.0750917,
+    "lon": 25.1396198,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/618144429",
+    "name": "Автомийка 777",
+    "address": "Кульпарківська вулиця",
+    "settlement": "Львів",
+    "lat": 49.8131411,
+    "lon": 23.9851793,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/625602007",
+    "name": "СТО",
+    "address": "вулиця Героїв Майдану, 16-1",
+    "settlement": "Шептицький",
+    "lat": 50.3896731,
+    "lon": 24.242463,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/626200313",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Красне",
+    "lat": 49.9255442,
+    "lon": 24.6178836,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "way/626200314",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Красне",
+    "lat": 49.9250933,
+    "lon": 24.6178856,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/628658152",
+    "name": "СТО",
+    "address": "вулиця Богдана Хмельницького, 29-Б",
+    "settlement": "Шептицький",
+    "lat": 50.3868832,
+    "lon": 24.230198,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/631603991",
+    "name": "Автомийка",
+    "address": "вулиця Коновальця, 3",
+    "settlement": "Шептицький",
+    "lat": 50.3845122,
+    "lon": 24.2261195,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/632396894",
+    "name": "СТО",
+    "address": "Садова вулиця, 18-А",
+    "settlement": "Сокільники",
+    "lat": 49.7820837,
+    "lon": 23.9618738,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/655413659",
+    "name": "Автосервіс ПП \"Фаворит\"",
+    "address": "Львівська вулиця, 51-А",
+    "settlement": "Шептицький",
+    "lat": 50.3636473,
+    "lon": 24.2198114,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/655421596",
+    "name": "СТО",
+    "address": "вулиця Богдана Хмельницького, 2",
+    "settlement": "Шептицький",
+    "lat": 50.3723309,
+    "lon": 24.2238338,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/655656276",
+    "name": "Автопарк ПП \"Василишин\"",
+    "address": "вулиця Богдана Хмельницького, 69-Б",
+    "settlement": "Шептицький",
+    "lat": 50.4047553,
+    "lon": 24.2348653,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/655656772",
+    "name": "СТО",
+    "address": "вулиця Богдана Хмельницького, 71-А",
+    "settlement": "Шептицький",
+    "lat": 50.4043568,
+    "lon": 24.2348093,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/656142206",
+    "name": "СТО",
+    "address": "вулиця Богдана Хмельницького, 24-Б",
+    "settlement": "Шептицький",
+    "lat": 50.3847935,
+    "lon": 24.2348163,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/656577719",
+    "name": "СТО",
+    "address": "вулиця Богдана Хмельницького",
+    "settlement": "Шептицький",
+    "lat": 50.4082375,
+    "lon": 24.231327,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/656910864",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Муроване",
+    "lat": 50.4028661,
+    "lon": 24.1079843,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/656945794",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Шептицький",
+    "lat": 50.3913012,
+    "lon": 24.2301272,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/659771545",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Сокаль",
+    "lat": 50.4710924,
+    "lon": 24.2903824,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/660985000",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Сокаль",
+    "lat": 50.4781611,
+    "lon": 24.2905183,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/666121779",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Солонка",
+    "lat": 49.7631638,
+    "lon": 24.0138794,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair",
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "way/666121780",
+    "name": "Автолазня",
+    "address": "Стрийська вулиця, 60",
+    "settlement": "Солонка",
+    "lat": 49.7632982,
+    "lon": 24.0139101,
+    "phone": null,
+    "website": null,
+    "opening_hours": "Mo-Su 08:00-22:00",
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/666121782",
+    "name": "Автомийка самообслуговування",
+    "address": "",
+    "settlement": "Солонка",
+    "lat": 49.7634395,
+    "lon": 24.0139127,
+    "phone": null,
+    "website": null,
+    "opening_hours": "24/7",
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/692551019",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Суховоля",
+    "lat": 49.8106039,
+    "lon": 23.8553887,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/700714829",
+    "name": "БОШ Авто Сервіс 112 Україна",
+    "address": "вулиця Академіка Ярослава Підстригача, 6",
+    "settlement": "Львів",
+    "lat": 49.7976369,
+    "lon": 24.0126125,
+    "phone": "+380 322 97 0107",
+    "website": "https://boschservice.lviv.ua/",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/729506357",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Рудне",
+    "lat": 49.8221042,
+    "lon": 23.9125296,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/734365080",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Золочів",
+    "lat": 49.7961475,
+    "lon": 24.9074729,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/737683803",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Золочів",
+    "lat": 49.8077431,
+    "lon": 24.9099397,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/753639862",
+    "name": "СТО",
+    "address": "Лісна вулиця, 71",
+    "settlement": "Соснівка",
+    "lat": 50.2925577,
+    "lon": 24.2426027,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/757077079",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Курахівка",
+    "lat": 50.3358777,
+    "lon": 24.2056308,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/758549267",
+    "name": "СТО",
+    "address": "присілок Заболотня",
+    "settlement": "Сілець",
+    "lat": 50.2980216,
+    "lon": 24.1841464,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/760414684",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Шкло",
+    "lat": 49.9428732,
+    "lon": 23.5500052,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/760414685",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Шкло",
+    "lat": 49.9432587,
+    "lon": 23.5496036,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/771464109",
+    "name": "Мийка авто (самообслуговування)",
+    "address": "",
+    "settlement": "Стрий",
+    "lat": 49.2628693,
+    "lon": 23.8703655,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/783975799",
+    "name": "SamWash",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8223825,
+    "lon": 23.9562913,
+    "phone": null,
+    "website": null,
+    "opening_hours": "24/7",
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/792268879",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Вінники",
+    "lat": 49.8264284,
+    "lon": 24.1359383,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/798912197",
+    "name": "Автомийка",
+    "address": "вулиця Богдана Хмельницького, 49-А",
+    "settlement": "Шептицький",
+    "lat": 50.3923367,
+    "lon": 24.2297195,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/802267752",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Городок",
+    "lat": 49.7870055,
+    "lon": 23.700054,
+    "phone": null,
+    "website": null,
+    "opening_hours": "24/7",
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/818498479",
+    "name": "СТО",
+    "address": "Львівська вулиця, 42",
+    "settlement": "Межиріччя",
+    "lat": 50.3547032,
+    "lon": 24.2142414,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/818498485",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Шептицький",
+    "lat": 50.3990148,
+    "lon": 24.2305455,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/824095244",
+    "name": "WashTec",
+    "address": "",
+    "settlement": "Брюховичі",
+    "lat": 49.897578,
+    "lon": 23.9628983,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/824095245",
+    "name": "LuxWash",
+    "address": "",
+    "settlement": "Рясне",
+    "lat": 49.8739793,
+    "lon": 23.9156957,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/825386019",
+    "name": "Автомийка 555",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8707339,
+    "lon": 24.0201677,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/830077631",
+    "name": "LuxWash",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8695592,
+    "lon": 23.9471759,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/832487523",
+    "name": "Автосервіс АвтоШанс",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8551001,
+    "lon": 23.984449,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "way/835397728",
+    "name": "Lux Wash",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8079984,
+    "lon": 24.0419792,
+    "phone": null,
+    "website": null,
+    "opening_hours": "24/7",
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/841486462",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Березець",
+    "lat": 49.6208553,
+    "lon": 23.6711734,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/857743585",
+    "name": "Автомийка",
+    "address": "Промислова вулиця, 53-Б",
+    "settlement": "Львів",
+    "lat": 49.8638439,
+    "lon": 24.0435498,
+    "phone": null,
+    "website": null,
+    "opening_hours": "24/7",
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/872222738",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Пустомити",
+    "lat": 49.7253188,
+    "lon": 23.899967,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "way/874576805",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Пустомити",
+    "lat": 49.7185485,
+    "lon": 23.9028345,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/874576807",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Пустомити",
+    "lat": 49.7186945,
+    "lon": 23.9026454,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/909251744",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.7922681,
+    "lon": 24.0573738,
+    "phone": null,
+    "website": null,
+    "opening_hours": "24/7",
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/914199240",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Рясне",
+    "lat": 49.8730099,
+    "lon": 23.9155656,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/915960880",
+    "name": "ICW",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.7873078,
+    "lon": 24.0188227,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/920029722",
+    "name": "Автомийка",
+    "address": "Промислова вулиця",
+    "settlement": "Шептицький",
+    "lat": 50.3929762,
+    "lon": 24.215513,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/934969636",
+    "name": "Мийка самообслуговування",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8042605,
+    "lon": 23.9802302,
+    "phone": null,
+    "website": null,
+    "opening_hours": "24/7",
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/970150235",
+    "name": "Lux Wash",
+    "address": "",
+    "settlement": "Стебник",
+    "lat": 49.2996821,
+    "lon": 23.5597388,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/970402621",
+    "name": "Clean Car",
+    "address": "",
+    "settlement": "Стебник",
+    "lat": 49.2984522,
+    "lon": 23.5490645,
+    "phone": null,
+    "website": null,
+    "opening_hours": "24/7",
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/971086383",
+    "name": "Lux wash",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8080652,
+    "lon": 24.0619578,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/975276783",
+    "name": "Lux Wash",
+    "address": "",
+    "settlement": "Трускавець",
+    "lat": 49.2841335,
+    "lon": 23.531424,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/1000263738",
+    "name": "СтарСервіс",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8015398,
+    "lon": 23.9797614,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/1023144910",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8115662,
+    "lon": 24.0185855,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/1039559763",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Андріївка",
+    "lat": 49.8824838,
+    "lon": 24.6303608,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/1043690329",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Красне",
+    "lat": 49.9281819,
+    "lon": 24.6205589,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/1050080666",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Пасіки-Зубрицькі",
+    "lat": 49.7973225,
+    "lon": 24.084767,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/1068889327",
+    "name": "Clean hub",
+    "address": "вулиця Василя Єрошенка, 22",
+    "settlement": "Львів",
+    "lat": 49.8537137,
+    "lon": 24.0025772,
+    "phone": null,
+    "website": null,
+    "opening_hours": "24/7",
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/1078454176",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Жвирка",
+    "lat": 50.4670151,
+    "lon": 24.2619879,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/1078454177",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Жвирка",
+    "lat": 50.4667013,
+    "lon": 24.2619417,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/1087788974",
+    "name": "Car Wash",
+    "address": "Пасічна вулиця, 129",
+    "settlement": "Львів",
+    "lat": 49.806449,
+    "lon": 24.0677978,
+    "phone": null,
+    "website": null,
+    "opening_hours": "24/7",
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/1107328320",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Сокільники",
+    "lat": 49.7859447,
+    "lon": 23.9767764,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/1127590352",
+    "name": "Шиномонтаж",
+    "address": "Замарстинівська вулиця, 139-А",
+    "settlement": "Львів",
+    "lat": 49.8630489,
+    "lon": 24.0258259,
+    "phone": "+380 67 790 7226",
+    "website": null,
+    "opening_hours": "Mo-Sa 09:00-21:00",
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "way/1182276762",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Моршин",
+    "lat": 49.151787,
+    "lon": 23.8746137,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/1208347895",
+    "name": "Автосервіс",
+    "address": "",
+    "settlement": "Тростянець",
+    "lat": 49.5535883,
+    "lon": 23.9879407,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair",
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "way/1213045293",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Сокільники",
+    "lat": 49.7775869,
+    "lon": 23.9754852,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/1213542947",
+    "name": "Автомийка",
+    "address": "Дрогобицька вулиця, 56",
+    "settlement": "Стрий",
+    "lat": 49.2543473,
+    "lon": 23.826856,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/1214736853",
+    "name": "Автомийка самообслуговування",
+    "address": "",
+    "settlement": "Стрий",
+    "lat": 49.2575968,
+    "lon": 23.8184451,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/1228620486",
+    "name": "СТО",
+    "address": "вулиця Івана Мазепи",
+    "settlement": "Шептицький",
+    "lat": 50.4015605,
+    "lon": 24.2469241,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/1239234775",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Самбір",
+    "lat": 49.5175246,
+    "lon": 23.2114884,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/1266076308",
+    "name": "Шиномонтаж",
+    "address": "",
+    "settlement": "Шептицький",
+    "lat": 50.3950555,
+    "lon": 24.2251053,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "way/1299837888",
+    "name": "Lux Wash",
+    "address": "",
+    "settlement": "Рудне",
+    "lat": 49.8675191,
+    "lon": 23.8982465,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/1304307898",
+    "name": "LuxWash",
+    "address": "",
+    "settlement": "Дрогобич",
+    "lat": 49.3334951,
+    "lon": 23.5118524,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/1319309915",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Зубра",
+    "lat": 49.7664974,
+    "lon": 24.0489709,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/1321657081",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Яворів",
+    "lat": 49.9268256,
+    "lon": 23.3629265,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/1327639407",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Рудня",
+    "lat": 49.5233481,
+    "lon": 23.1833764,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/1329593793",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Шептицький",
+    "lat": 50.3920914,
+    "lon": 24.2244087,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/1349597088",
+    "name": "Clean hub",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8667394,
+    "lon": 24.0556811,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/1360923220",
+    "name": "Автосервіс",
+    "address": "",
+    "settlement": "Бабичі",
+    "lat": 50.2018509,
+    "lon": 24.5176567,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair",
+      "tyres"
+    ]
+  },
+  {
+    "osm_id": "way/1373861702",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Пасіки-Зубрицькі",
+    "lat": 49.7807593,
+    "lon": 24.0700421,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/1378268542",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Шептицький",
+    "lat": 50.3929035,
+    "lon": 24.215862,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/1387454714",
+    "name": "Автомийка LuxCyber",
+    "address": "вулиця Дорожна, 2",
+    "settlement": "Пасіки-Зубрицькі",
+    "lat": 49.7828697,
+    "lon": 24.0800639,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/1390672181",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Сокільники",
+    "lat": 49.7802657,
+    "lon": 24.0128032,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/1391509748",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Яворів",
+    "lat": 49.9576465,
+    "lon": 23.411473,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/1391509749",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Яворів",
+    "lat": 49.9577444,
+    "lon": 23.4118074,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/1395468031",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Зубра",
+    "lat": 49.7665013,
+    "lon": 24.0489476,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/1395502000",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Сокільники",
+    "lat": 49.7889224,
+    "lon": 23.9794528,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/1395748729",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Зубра",
+    "lat": 49.7610561,
+    "lon": 24.0313222,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/1395748734",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Зубра",
+    "lat": 49.76114,
+    "lon": 24.0317886,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/1431964773",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Львів",
+    "lat": 49.8563287,
+    "lon": 24.0350832,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/1451463521",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Мацошин",
+    "lat": 50.0381487,
+    "lon": 24.0102407,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/1481967324",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Старий Самбір",
+    "lat": 49.4504447,
+    "lon": 23.000854,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/1487651081",
+    "name": "Автомийка LuxWash",
+    "address": "вулиця Романа Шухевича, 44",
+    "settlement": "Пасіки-Зубрицькі",
+    "lat": 49.7808115,
+    "lon": 24.0703319,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/1491173564",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Пасіки-Зубрицькі",
+    "lat": 49.7829447,
+    "lon": 24.0801258,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/1524899132",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Пасіки-Зубрицькі",
+    "lat": 49.7724395,
+    "lon": 24.1008891,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/1524899133",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Пасіки-Зубрицькі",
+    "lat": 49.7721873,
+    "lon": 24.1012672,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/1524899138",
+    "name": "Автомийка Luxwash",
+    "address": "",
+    "settlement": "Пасіки-Зубрицькі",
+    "lat": 49.7723351,
+    "lon": 24.1010675,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/1564378080",
+    "name": "NRG Automotive Tesla Service",
+    "address": "Жовківська вулиця, 8",
+    "settlement": "Малехів",
+    "lat": 49.8855686,
+    "lon": 24.0600838,
+    "phone": null,
+    "website": "https://instagram.com/nrg_teslaservice",
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/1571010028",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Солонка",
+    "lat": 49.7619228,
+    "lon": 24.0150796,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/1574410137",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Басівка",
+    "lat": 49.7856324,
+    "lon": 23.9171587,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/1574410139",
+    "name": "Автомийка",
+    "address": "",
+    "settlement": "Басівка",
+    "lat": 49.7856511,
+    "lon": 23.9171284,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "car_wash"
+    ]
+  },
+  {
+    "osm_id": "way/1580471213",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Сокільники",
+    "lat": 49.7813547,
+    "lon": 24.0131578,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  },
+  {
+    "osm_id": "way/1580471214",
+    "name": "СТО",
+    "address": "",
+    "settlement": "Сокільники",
+    "lat": 49.7813655,
+    "lon": 24.0132672,
+    "phone": null,
+    "website": null,
+    "opening_hours": null,
+    "types": [
+      "repair"
+    ]
+  }
+]

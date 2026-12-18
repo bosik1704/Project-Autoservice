@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+{% from "_icons.html" import ico, theme_toggle, maptype_button %}
+{% block title %}{{ s.name }}{% endblock %}
+{% block topbar %}{% endblock %}
+{% block footer %}{% endblock %}
+{% block content %}
+<a class="back-fab" href="/" id="back-link" title="Назад до результатів">{{ ico("back") }}<span class="sr-only">Назад до результатів</span></a>
+{{ theme_toggle("theme-fab") }}
+{{ maptype_button() }}
+<div id="service-map" class="service-map" role="application" aria-label="Карта з розташуванням сервісу"></div>
+
+<article class="svc-card" id="service" data-lat="{{ s.lat }}" data-lon="{{ s.lon }}" data-name="{{ s.name }}"
+         data-status="{{ s.open_status }}" data-source="{{ "user" if is_user else "osm" }}" data-icon="{{ primary_icon }}">
+  <header class="svc-head">
+    <span class="badge-pin st-{{ s.open_status }} big">{{ ico(primary_icon) }}</span>
+    <div>
+      <h1>{{ s.name }}</h1>
+      <p class="svc-where">{{ ico("pin") }}<span>{{ [s.settlement, s.address]|select|join(", ") or "Адресу не вказано" }}</span></p>
+    </div>
+  </header>
+  <p class="svc-status"><span class="status-pill st-{{ s.open_status }}" id="status-badge">{{ status_label }}</span></p>
+
+  {% if is_user %}<p class="svc-user"><span class="user-badge" id="user-badge">Додано користувачем</span>{% if added_at %} <span class="muted" id="added-at">Додано: {{ added_at }}</span>{% endif %}</p>{% endif %}
+
+  <p class="svc-actions">
+    <a class="action primary" id="route-google" target="_blank" rel="noopener noreferrer"
+       href="https://www.google.com/maps/dir/?api=1&amp;destination={{ s.lat }},{{ s.lon }}">{{ ico("route") }}<span>Маршрут</span></a>
+    <a class="action" id="route-osm" target="_blank" rel="noopener noreferrer"
+       href="https://www.openstreetmap.org/?mlat={{ s.lat }}&amp;mlon={{ s.lon }}#map=17/{{ s.lat }}/{{ s.lon }}">{{ ico("map") }}<span>OSM маршрут</span></a>
+    {% if phone_href %}<a class="action" id="action-call" href="tel:{{ phone_href }}">{{ ico("phone") }}<span>Зателефонувати</span></a>{% endif %}
+    {% if website_url %}<a class="action" id="action-site" href="{{ website_url }}" target="_blank" rel="noopener noreferrer">{{ ico("globe") }}<span>Сайт</span></a>{% endif %}
+    {% if s.osm_url %}<a class="action" id="action-osm" href="{{ s.osm_url }}" target="_blank" rel="noopener noreferrer">{{ ico("info") }}<span>В OpenStreetMap</span></a>{% endif %}
+  </p>
+
+  <dl class="details">
+    <dt>Графік роботи</dt>
+    <dd>{% if s.opening_hours %}<code>{{ s.opening_hours }}</code>{% else %}Графік не вказано{% if not is_user %} в OpenStreetMap{% endif %}{% endif %}
+      {% if s.open_status == "unknown" and s.opening_hours %}<br><small>Не вдалося розпізнати графік — перевірте за телефоном.</small>{% endif %}</dd>
+    <dt>Послуги</dt>
+    <dd>{% for t in s.types %}<span class="chip static">{{ t.name }}</span> {% else %}—{% endfor %}</dd>
+    <dt>Телефон</dt>
+    <dd>{% if phone_href %}<a href="tel:{{ phone_href }}">{{ s.phone }}</a>{% else %}—{% endif %}</dd>
+    <dt>Сайт</dt>
+    <dd>{% if website_url %}<a href="{{ website_url }}" target="_blank" rel="noopener noreferrer">{{ s.website }}</a>{% elif s.website %}{{ s.website }}{% else %}—{% endif %}</dd>
+    <dt>Дані оновлено</dt>
+    <dd>{{ s.updated_at.strftime("%d.%m.%Y") }}</dd>
+  </dl>
+  <p class="muted attribution">Карта: © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a>, © <a href="https://stadiamaps.com/" target="_blank" rel="noopener noreferrer">Stadia Maps</a>, © <a href="https://openmaptiles.org/" target="_blank" rel="noopener noreferrer">OpenMapTiles</a>; супутник — © Esri, Maxar, Earthstar Geographics.</p>
+</article>
+{% endblock %}
+{% block scripts %}<script src="/static/js/service.js"></script>{% endblock %}

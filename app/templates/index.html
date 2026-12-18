@@ -1,0 +1,285 @@
+{% extends "base.html" %}
+{% from "_icons.html" import ico, theme_toggle, maptype_button %}
+{% block title %}Пошук найближчого автосервісу{% endblock %}
+{% block topbar %}{% endblock %}
+{% block footer %}{% endblock %}
+{% block content %}
+<div class="app" id="app">
+  <div class="map-wrap">
+    <div id="map" role="application" aria-label="Інтерактивна карта"></div>
+  </div>
+
+  <button type="button" id="geo-btn" class="fab" title="Моє місцезнаходження" aria-label="Визначити моє місцезнаходження">{{ ico("locate") }}</button>
+
+  {{ maptype_button() }}
+
+  <p id="geo-msg" class="toast" role="status" hidden></p>
+
+  <div class="float-col">
+    <section class="search-card" aria-label="Пошук">
+      <a class="brand" href="/">{{ ico("logo", "logo") }}<span>Автосервіс поруч</span></a>
+
+      <div class="omni-wrap">
+        <label for="omnibox" class="sr-only">Пошук місця або сервісу</label>
+        <span class="omni-icon">{{ ico("search") }}</span>
+        <input type="search" id="omnibox" role="combobox" aria-expanded="false" aria-controls="suggestions"
+               aria-autocomplete="list" autocomplete="off" spellcheck="false"
+               placeholder="Місто, село або назва сервісу">
+        <button type="button" id="omnibox-clear" class="icon-btn" aria-label="Очистити пошук" hidden>{{ ico("close") }}</button>
+        <ul id="suggestions" class="suggestions" role="listbox" aria-label="Підказки пошуку" hidden></ul>
+      </div>
+
+      <div class="card-actions">
+      {{ theme_toggle() }}
+      <div class="menu-wrap">
+        <button type="button" id="menu-btn" class="icon-btn" aria-haspopup="true" aria-expanded="false" aria-controls="menu" aria-label="Меню">{{ ico("more") }}</button>
+        <nav id="menu" class="menu" aria-label="Додаткові сторінки" hidden>
+          <button type="button" id="menu-add">{{ ico("plus") }}<span>Додати сервіс</span></button>
+          <a href="/about">{{ ico("info") }}<span>Про проєкт</span></a>
+          <a href="/docs" target="_blank" rel="noopener noreferrer">{{ ico("api") }}<span>API</span></a>
+        </nav>
+      </div>
+      </div>
+    </section>
+
+    <section id="sheet" class="panel" data-state="peek" aria-label="Результати пошуку">
+      <button type="button" id="sheet-handle" class="sheet-handle" aria-expanded="false" aria-controls="sheet-body"
+              aria-label="Розгорнути або згорнути панель результатів"><span class="grip"></span></button>
+
+      <div class="views">
+        <div class="list-view" id="list-view">
+          <div class="panel-head">
+            <div class="origin-line">
+              {{ ico("pin", "origin-ico") }}
+              <p id="origin-info" class="origin-info"><span id="origin-text">Точку пошуку не обрано</span></p>
+              <button type="button" id="origin-clear" class="icon-btn small" aria-label="Скинути точку пошуку" hidden>{{ ico("close") }}</button>
+              <button type="button" id="geo-link" class="text-btn">{{ ico("locate") }}<span>Моє місцезнаходження</span></button>
+            </div>
+
+            <div class="add-row">
+              <button type="button" id="add-btn" class="action primary small">{{ ico("plus") }}<span>Додати сервіс</span></button>
+            </div>
+
+            <div class="chips-row" id="chips" role="group" aria-label="Фільтри">
+              <button type="button" id="open-now" class="chip" aria-pressed="false">{{ ico("clock") }}<span>Відчинено зараз</span></button>
+              <button type="button" id="radius-chip" class="chip" aria-haspopup="menu" aria-expanded="false" aria-controls="radius-menu"><span id="radius-label">10 км</span>{{ ico("chevron", "caret") }}</button>
+              <span id="type-chips" class="type-chips" role="group" aria-label="Види послуг"></span>
+              <button type="button" id="more-btn" class="chip" aria-expanded="false" aria-controls="more-panel"><span id="more-label">Ще</span>{{ ico("chevron", "caret") }}</button>
+            </div>
+
+            <div id="more-panel" class="more-panel" hidden>
+              <p class="more-title">Інші види послуг</p>
+              <div id="type-filters" class="chip-wrap" role="group" aria-label="Інші види послуг"></div>
+              <p class="more-title">Показати до</p>
+              <div class="chip-wrap" id="limit-group" role="group" aria-label="Кількість результатів">
+                <button type="button" id="limit-20" class="chip" data-limit="20" aria-pressed="true"><span>20</span></button>
+                <button type="button" id="limit-50" class="chip" data-limit="50" aria-pressed="false"><span>50</span></button>
+              </div>
+            </div>
+            <p id="radius-note" class="note" hidden>Радіус не застосовується під час пошуку за назвою.</p>
+          </div>
+
+          <div class="panel-body" id="sheet-body">
+            <div id="warning" class="warning" role="alert" hidden>{{ ico("alert") }}<span id="warning-text"></span></div>
+            <p id="status-line" class="status-line" aria-live="polite">Оберіть точку пошуку, щоб побачити найближчі автосервіси.</p>
+            <div id="state-box" class="state-box" hidden></div>
+            <ol id="results" class="results"></ol>
+          </div>
+        </div>
+        <section id="details" class="details-view" role="region" aria-labelledby="details-title" aria-busy="false" inert>
+          <div class="details-head">
+            <button type="button" id="details-back" class="text-btn">{{ ico("back") }}<span>Назад до списку</span></button>
+            <button type="button" id="details-close" class="icon-btn" aria-label="Закрити опис">{{ ico("close") }}</button>
+          </div>
+          <div class="details-scroll" id="details-scroll">
+            <header class="dv-title-row">
+              <span id="details-badge" class="dv-badge" aria-hidden="true"></span>
+              <div class="dv-title-text">
+                <h2 id="details-title" tabindex="-1">Завантаження…</h2>
+                <p class="dv-where" id="details-where-line" hidden>{{ ico("pin") }}<span id="details-where"></span></p>
+              </div>
+            </header>
+
+            <div id="details-skeleton" class="dv-skeleton" aria-hidden="true">
+              <span class="sk sk-line w40"></span>
+              <span class="sk sk-line w80"></span>
+              <span class="sk sk-line w60"></span>
+              <span class="sk sk-block"></span>
+              <span class="sk sk-line w80"></span>
+              <span class="sk sk-line w60"></span>
+            </div>
+
+            <div id="details-error" class="state-box error" role="alert" hidden>
+              <span class="state-ico">{{ ico("alert") }}</span>
+              <p class="state-hint" id="details-error-text">Не вдалося завантажити опис сервісу.</p>
+              <button type="button" id="details-retry" class="text-btn">Спробувати ще раз</button>
+            </div>
+
+            <div id="details-content" hidden>
+              <p class="dv-meta">
+                <span id="details-status" class="status-pill st-unknown"></span>
+                <span id="details-distance" class="distance" hidden></span>
+              </p>
+              <p class="dv-user" id="details-user-line" hidden>
+                <span id="details-user" class="user-badge">Додано користувачем</span>
+                <span id="details-added" class="muted"></span>
+              </p>
+
+              <div class="dv-actions" role="group" aria-label="Дії із сервісом">
+                <a id="details-route" class="action primary small" target="_blank" rel="noopener noreferrer" href="#">{{ ico("route") }}<span>Маршрут</span></a>
+                <a id="details-route-osm" class="action small" target="_blank" rel="noopener noreferrer" href="#">{{ ico("map") }}<span>OSM маршрут</span></a>
+                <a id="details-call" class="action small" href="#" hidden>{{ ico("phone") }}<span>Зателефонувати</span></a>
+                <a id="details-site" class="action small" target="_blank" rel="noopener noreferrer" href="#" hidden>{{ ico("globe") }}<span>Сайт</span></a>
+                <button type="button" id="details-share" class="action small">{{ ico("share") }}<span>Поділитися</span></button>
+              </div>
+
+              <dl class="dv-info">
+                <dt>Графік роботи</dt>
+                <dd id="details-hours"></dd>
+                <dt>Послуги</dt>
+                <dd id="details-types" class="chips"></dd>
+                <dt>Телефон</dt>
+                <dd id="details-phone"></dd>
+                <dt>Сайт</dt>
+                <dd id="details-website"></dd>
+                <dt>Дані оновлено</dt>
+                <dd id="details-updated"></dd>
+              </dl>
+              <p class="dv-page-link"><a id="details-open-page" href="#">Відкрити окремою сторінкою</a></p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+  </div>
+
+  <div id="pick-banner" class="pick-banner" role="region" aria-labelledby="pick-text" tabindex="-1" hidden>
+    <p class="pick-text"><span id="pick-text">Клацніть на карті, де розташований сервіс</span>
+      <span id="pick-hint" class="pick-hint">Помаранчевий пін можна перетягнути, щоб уточнити місце.</span></p>
+    <div class="pick-actions">
+      <button type="button" id="pick-confirm" class="action primary small" disabled>{{ ico("pin") }}<span>Використати цю точку</span></button>
+      <button type="button" id="pick-cancel" class="action small"><span>Скасувати</span></button>
+    </div>
+  </div>
+
+  <div id="radius-menu" class="popmenu" role="menu" aria-label="Радіус пошуку" hidden></div>
+</div>
+
+<div id="geo-help" class="dialog-backdrop" hidden>
+  <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="geo-help-title" aria-describedby="geo-help-lead" tabindex="-1">
+    <div class="dialog-head">
+      <h2 id="geo-help-title">Як дозволити доступ до місцезнаходження</h2>
+      <button type="button" id="geo-help-close" class="icon-btn" aria-label="Закрити підказку">{{ ico("close") }}</button>
+    </div>
+    <p id="geo-help-lead" class="dialog-lead">Доступ до місцезнаходження заборонено для цього сайту.</p>
+    <div id="geo-help-steps" class="help-steps">
+      <details data-platform="desktop">
+        <summary>Chrome / Edge на комп'ютері</summary>
+        <ol>
+          <li>Натисніть значок ліворуч від адреси сайту (ⓘ, 🔒 або «налаштування»).</li>
+          <li>Оберіть «Дозволи для сайту» або «Налаштування сайту».</li>
+          <li>У пункті «Місцезнаходження» виберіть «Дозволити», потім перезавантажте сторінку (F5).</li>
+        </ol>
+      </details>
+      <details data-platform="desktop">
+        <summary>Windows: перевірте системні параметри</summary>
+        <ol>
+          <li>Відкрийте Параметри → Конфіденційність і захист → Розташування.</li>
+          <li>Переконайтеся, що розташування увімкнено і що увімкнено «Дозволити класичним програмам доступ до розташування» (це стосується Chrome та Edge).</li>
+        </ol>
+      </details>
+      <details data-platform="android">
+        <summary>Android, Chrome</summary>
+        <ol>
+          <li>Натисніть ⋮ → Налаштування → Налаштування сайтів → Місцезнаходження й дозвольте доступ для цього сайту.</li>
+          <li>Переконайтеся, що на телефоні увімкнено «Місцезнаходження» (шторка швидких налаштувань або Налаштування → Місцезнаходження).</li>
+        </ol>
+      </details>
+      <details data-platform="ios">
+        <summary>iPhone, Safari</summary>
+        <ol>
+          <li>Параметри → Конфіденційність → Служби локації → Safari — виберіть «Під час використання».</li>
+          <li>У Safari: аА (ліворуч від адреси) → Параметри вебсайту → Місцезнаходження → Дозволити.</li>
+        </ol>
+      </details>
+    </div>
+    <div class="dialog-actions">
+      <button type="button" id="geo-help-retry" class="action primary"><span>Спробувати ще раз</span></button>
+      <button type="button" id="geo-help-place" class="action"><span>Обрати населений пункт</span></button>
+    </div>
+  </div>
+</div>
+
+<div id="add-dialog-backdrop" class="dialog-backdrop" hidden>
+  <div id="add-dialog" class="dialog" role="dialog" aria-modal="true" aria-labelledby="add-title" aria-describedby="add-lead" tabindex="-1">
+    <div class="dialog-head">
+      <h2 id="add-title">Додати сервіс</h2>
+      <button type="button" id="add-close" class="icon-btn" aria-label="Закрити форму">{{ ico("close") }}</button>
+    </div>
+    <p id="add-lead" class="dialog-lead">Поля, позначені зірочкою (*), обов'язкові. Нові сервіси з'являються після перевірки адміністратором.</p>
+    <form id="add-form" novalidate autocomplete="off">
+      <div id="add-error" class="form-alert" role="alert" hidden></div>
+
+      <div class="field">
+        <label for="add-name">Назва <span class="req" aria-hidden="true">*</span></label>
+        <input type="text" id="add-name" name="name" maxlength="100" required aria-required="true" aria-describedby="add-name-error" autocomplete="off">
+        <p id="add-name-error" class="field-error" hidden></p>
+      </div>
+
+      <fieldset class="field" id="add-types-field" aria-describedby="add-types-error">
+        <legend>Вид послуг <span class="req" aria-hidden="true">*</span><span class="sr-only"> (обов'язково, оберіть щонайменше один)</span></legend>
+        <div id="add-types-main" class="chip-wrap"></div>
+        <details id="add-types-more-wrap" class="types-more">
+          <summary>Ще види послуг</summary>
+          <div id="add-types-more" class="chip-wrap"></div>
+        </details>
+        <p id="add-types-error" class="field-error" hidden></p>
+      </fieldset>
+
+      <div class="field">
+        <label for="add-address">Адреса</label>
+        <input type="text" id="add-address" name="address" maxlength="150" aria-describedby="add-address-error" autocomplete="off">
+        <p id="add-address-error" class="field-error" hidden></p>
+      </div>
+
+      <div class="field-row">
+        <div class="field">
+          <label for="add-phone">Телефон</label>
+          <input type="tel" id="add-phone" name="phone" aria-describedby="add-phone-error" autocomplete="off" placeholder="+380 32 123-45-67">
+          <p id="add-phone-error" class="field-error" hidden></p>
+        </div>
+        <div class="field">
+          <label for="add-website">Сайт</label>
+          <input type="url" id="add-website" name="website" maxlength="200" aria-describedby="add-website-error" autocomplete="off" placeholder="https://example.com">
+          <p id="add-website-error" class="field-error" hidden></p>
+        </div>
+      </div>
+
+      <div class="field">
+        <div class="label-line">
+          <label for="add-hours">Графік роботи</label>
+          <button type="button" id="add-hours-help" class="icon-btn small" aria-expanded="false" aria-controls="add-hours-help-text" aria-label="Як записати графік роботи">{{ ico("help") }}</button>
+        </div>
+        <input type="text" id="add-hours" name="opening_hours" maxlength="120" aria-describedby="add-hours-hint add-hours-error" autocomplete="off" spellcheck="false">
+        <p id="add-hours-hint" class="field-hint">Наприклад: <code>Mo-Fr 09:00-18:00; Sa 10:00-15:00</code></p>
+        <p id="add-hours-help-text" class="field-hint help-text" hidden>Формат OpenStreetMap: дні тижня Mo Tu We Th Fr Sa Su (діапазон через дефіс, наприклад Mo-Fr), далі через пробіл години «09:00-18:00»; різні дні чи проміжки розділяються крапкою з комою. Цілодобово — <code>24/7</code>, вихідний — <code>off</code>. Якщо не впевнені — залиште поле порожнім.</p>
+        <p id="add-hours-error" class="field-error" hidden></p>
+      </div>
+
+      <div class="hp-field" aria-hidden="true">
+        <label for="add-hp">Не заповнюйте це поле</label>
+        <input type="text" id="add-hp" name="hp" tabindex="-1" autocomplete="off">
+      </div>
+
+      <p class="coords-line"><span>Місце на карті:</span> <output id="add-coords" for="add-change-place"></output>
+        <button type="button" id="add-change-place" class="text-btn">Змінити місце</button></p>
+
+      <div class="dialog-actions">
+        <button type="submit" id="add-submit" class="action primary"><span id="add-spinner" class="spinner" hidden></span><span id="add-submit-label">Додати сервіс</span></button>
+        <button type="button" id="add-cancel" class="action">Скасувати</button>
+      </div>
+    </form>
+  </div>
+</div>
+{% endblock %}
+{% block scripts %}<script src="/static/js/index.js"></script>{% endblock %}
